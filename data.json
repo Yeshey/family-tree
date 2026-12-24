@@ -1,175 +1,3132 @@
 [
-  { "id": "joao_filipe", "data": { "first name": "João Filipe", "last name": "Silva de Almeida", "gender": "M", "born": "19 July 2002" }, "rels": { "parents": ["rui", "tania"] } },
-  { "id": "david", "data": { "first name": "David", "last name": "Silva de Almeida", "gender": "M", "born": "20 September 2004" }, "rels": { "parents": ["rui", "tania"] } },
-  { "id": "rui", "data": { "first name": "Rui Manuel", "last name": "dos Santos Almeida", "gender": "M", "born": "27 Janeiro 1970" }, "rels": { "spouses": ["tania"], "children": ["joao_filipe", "david"], "parents": ["herminio", "clarinda"] } },
-  { "id": "tania", "data": { "first name": "Tânia", "last name": "José Marques Silva de Almeida", "gender": "F", "born": "13 Setembro 1974" }, "rels": { "spouses": ["rui"], "children": ["joao_filipe", "david"], "parents": ["martinho", "cidalia"] } },
-
-  { "id": "martinho", "data": { "first name": "Martinho", "last name": "Gomes da Silva", "gender": "M" }, "rels": { "spouses": ["cidalia"], "children": ["tania", "edgar", "ivo", "magna", "mariano", "nuno"], "parents": ["jose_silva_pai", "maria_mae_martinho"] } },
-  { "id": "cidalia", "data": { "first name": "Cidália", "last name": "Rodrigues Marques", "gender": "F" }, "rels": { "spouses": ["martinho"], "children": ["tania", "edgar", "ivo", "magna", "mariano", "nuno"], "parents": ["jose_marques", "maria_rodrigues_cro"] } },
-
-  { "id": "edgar", "data": { "first name": "José Edgar", "last name": "Marques da Silva", "gender": "M" }, "rels": { "parents": ["martinho", "cidalia"], "spouses": ["regina"], "children": ["pedro_ns", "lucas_ns"] } },
-  { "id": "ivo", "data": { "first name": "Ivo José", "last name": "Marques da Silva", "gender": "M", "died": "2018", "notes": "Morreu internado com esquizofrenia." }, "rels": { "parents": ["martinho", "cidalia"] } },
-  { "id": "magna", "data": { "first name": "Magna José", "last name": "Marques Silva Vasconcelos", "gender": "F", "born": "7 Outubro 1965" }, "rels": { "parents": ["martinho", "cidalia"], "spouses": ["paulo_v"], "children": ["sara_v", "rui_v", "antonio_v"] } },
-  { "id": "mariano", "data": { "first name": "Mariano José", "last name": "Marques da Silva", "gender": "M", "born": "21 Setembro 1971", "died": "2004", "notes": "Morreu de pneumonia." }, "rels": { "parents": ["martinho", "cidalia"], "spouses": ["luisa_f"], "children": ["marta_fs"] } },
-  { "id": "nuno", "data": { "first name": "Nuno Rodrigo", "last name": "Marques da Silva", "gender": "M", "born": "17 Março 1980" }, "rels": { "parents": ["martinho", "cidalia"] } },
-
-  { "id": "regina", "data": { "first name": "Regina", "last name": "Nascimento Silva", "gender": "F" }, "rels": { "spouses": ["edgar"], "children": ["pedro_ns", "lucas_ns"] } },
-  { "id": "pedro_ns", "data": { "first name": "Pedro", "last name": "Nascimento Silva", "gender": "M" }, "rels": { "parents": ["edgar", "regina"], "spouses": ["pedro_ns_wife"] } },
-  { "id": "pedro_ns_wife", "data": { "first name": "--?--", "last name": "", "gender": "F", "notes": "Esposa de Pedro Nascimento Silva; nome desconhecido." }, "rels": { "spouses": ["pedro_ns"] } },
-  { "id": "lucas_ns", "data": { "first name": "Lucas", "last name": "Nascimento Silva", "gender": "M" }, "rels": { "parents": ["edgar", "regina"] } },
-
-  { "id": "paulo_v", "data": { "first name": "Paulo", "last name": "Vasconcelos", "gender": "M" }, "rels": { "spouses": ["magna"], "children": ["sara_v", "rui_v", "antonio_v"] } },
-  { "id": "sara_v", "data": { "first name": "Sara Isabel", "last name": "Silva Vasconcelos", "gender": "F" }, "rels": { "parents": ["magna", "paulo_v"] } },
-  { "id": "rui_v", "data": { "first name": "Rui Martinho", "last name": "Silva Vasconcelos", "gender": "M" }, "rels": { "parents": ["magna", "paulo_v"] } },
-  { "id": "antonio_v", "data": { "first name": "António", "last name": "Silva Vasconcelos", "gender": "M" }, "rels": { "parents": ["magna", "paulo_v"] } },
-
-  { "id": "luisa_f", "data": { "first name": "Luisa", "last name": "Fosquinha", "gender": "F" }, "rels": { "spouses": ["mariano"], "children": ["marta_fs"] } },
-  { "id": "marta_fs", "data": { "first name": "Marta", "last name": "Fosquinha Silva", "gender": "F" }, "rels": { "parents": ["mariano", "luisa_f"], "spouses": ["sabrina_s"] } },
-  { "id": "sabrina_s", "data": { "first name": "Sabrina", "last name": "Silva", "gender": "F", "notes": "Brasileira." }, "rels": { "spouses": ["marta_fs"] } },
-
-  { "id": "jose_silva_pai", "data": { "first name": "José", "last name": "Silva", "gender": "M", "job": "Carpinteiro", "notes": "Morreu de alcoolismo, ainda novo." }, "rels": { "spouses": ["maria_mae_martinho"], "children": ["martinho", "joao_gs", "vera_gs", "maria_ags", "olivia_gs"] } },
-  { "id": "maria_mae_martinho", "data": { "first name": "Maria", "last name": "", "gender": "F" }, "rels": { "spouses": ["jose_silva_pai"], "children": ["martinho", "joao_gs", "vera_gs", "maria_ags", "olivia_gs"] } },
-  { "id": "joao_gs", "data": { "first name": "João", "last name": "Gomes da Silva", "gender": "M", "notes": "Teve 7 filhos; todos vivem nos Estados Unidos (Massachusetts)." }, "rels": { "parents": ["jose_silva_pai", "maria_mae_martinho"], "children": ["joao_gs_child1", "joao_gs_child2", "joao_gs_child3", "joao_gs_child4", "joao_gs_child5", "joao_gs_child6", "joao_gs_child7"] } },
-  { "id": "joao_gs_child1", "data": { "first name": "--?--", "last name": "Gomes da Silva", "gender": "--?--", "notes": "Um dos 7 filhos de João Gomes da Silva; vive nos EUA (Massachusetts)." }, "rels": { "parents": ["joao_gs"] } },
-  { "id": "joao_gs_child2", "data": { "first name": "--?--", "last name": "Gomes da Silva", "gender": "--?--", "notes": "Um dos 7 filhos de João Gomes da Silva; vive nos EUA (Massachusetts)." }, "rels": { "parents": ["joao_gs"] } },
-  { "id": "joao_gs_child3", "data": { "first name": "--?--", "last name": "Gomes da Silva", "gender": "--?--", "notes": "Um dos 7 filhos de João Gomes da Silva; vive nos EUA (Massachusetts)." }, "rels": { "parents": ["joao_gs"] } },
-  { "id": "joao_gs_child4", "data": { "first name": "--?--", "last name": "Gomes da Silva", "gender": "--?--", "notes": "Um dos 7 filhos de João Gomes da Silva; vive nos EUA (Massachusetts)." }, "rels": { "parents": ["joao_gs"] } },
-  { "id": "joao_gs_child5", "data": { "first name": "--?--", "last name": "Gomes da Silva", "gender": "--?--", "notes": "Um dos 7 filhos de João Gomes da Silva; vive nos EUA (Massachusetts)." }, "rels": { "parents": ["joao_gs"] } },
-  { "id": "joao_gs_child6", "data": { "first name": "--?--", "last name": "Gomes da Silva", "gender": "--?--", "notes": "Um dos 7 filhos de João Gomes da Silva; vive nos EUA (Massachusetts)." }, "rels": { "parents": ["joao_gs"] } },
-  { "id": "joao_gs_child7", "data": { "first name": "--?--", "last name": "Gomes da Silva", "gender": "--?--", "notes": "Um dos 7 filhos de João Gomes da Silva; vive nos EUA (Massachusetts)." }, "rels": { "parents": ["joao_gs"] } },
-  { "id": "vera_gs", "data": { "first name": "Vera", "last name": "Gomes da Silva", "gender": "F" }, "rels": { "parents": ["jose_silva_pai", "maria_mae_martinho"] } },
-  { "id": "maria_ags", "data": { "first name": "Maria Ascenção", "last name": "Gomes da Silva", "gender": "F" }, "rels": { "parents": ["jose_silva_pai", "maria_mae_martinho"] } },
-  { "id": "olivia_gs", "data": { "first name": "Olivia", "last name": "Gomes da Silva", "gender": "F" }, "rels": { "parents": ["jose_silva_pai", "maria_mae_martinho"] } },
-
-  { "id": "jose_marques", "data": { "first name": "José", "last name": "Marques", "gender": "M", "job": "Barbeiro e agricultor; trabalhava vimes.", "notes": "Emigrou para o Curaçao; trabalhou numa refinaria." }, "rels": { "spouses": ["maria_rodrigues_cro"], "children": ["cidalia", "nivalda", "almerino", "zelia"], "parents": ["manuel_marques_pai", "joana_mercedes_marques"] } },
-  { "id": "maria_rodrigues_cro", "data": { "first name": "Maria", "last name": "Rodrigues Cró", "gender": "F", "job": "Massagista e bordadeira; criava galinhas e vendia ovos.", "notes": "Fazia rezas para afastar o mau-olhado." }, "rels": { "spouses": ["jose_marques"], "children": ["cidalia", "nivalda", "almerino", "zelia"], "parents": ["manuel_cro", "virginia_jesus"] } },
-  { "id": "nivalda", "data": { "first name": "Nivalda", "last name": "Rodrigues Marques Rebolo", "gender": "F" }, "rels": { "parents": ["jose_marques", "maria_rodrigues_cro"] } },
-
-  { "id": "manuel_cro", "data": { "first name": "Manuel", "last name": "Cró", "gender": "M", "notes": "Bêbado; morreu porque adormeceu embriagado numa levada e, com o frio da água, apanhou uma pneumonia da qual morreu." }, "rels": { "spouses": ["virginia_jesus"], "children": ["maria_rodrigues_cro", "joao_silvino_cro"] } },
-  { "id": "virginia_jesus", "data": { "first name": "Virgínia", "last name": "de Jesus", "gender": "F" }, "rels": { "spouses": ["manuel_cro"], "children": ["maria_rodrigues_cro", "joao_silvino_cro"] } },
-  { "id": "joao_silvino_cro", "data": { "first name": "João Silvino", "last name": "Cró", "gender": "M" }, "rels": { "parents": ["manuel_cro", "virginia_jesus"] } },
-
-  { "id": "almerino", "data": { "first name": "Almerino", "last name": "Rodrigues Marques", "gender": "M" }, "rels": { "parents": ["jose_marques", "maria_rodrigues_cro"], "spouses": ["odilia", "almerino_partner2"], "children": ["sandro_m", "carlo_m", "helder_m", "mariana_m2", "carolina_m2"] } },
-  { "id": "odilia", "data": { "first name": "Odília", "last name": "", "gender": "F" }, "rels": { "spouses": ["almerino"], "children": ["sandro_m", "carlo_m", "helder_m"] } },
-  { "id": "sandro_m", "data": { "first name": "Sandro", "last name": "Marques", "gender": "M" }, "rels": { "parents": ["almerino", "odilia"], "spouses": ["sandro_wife"], "children": ["sandro_son", "sandro_daughter"] } },
-  { "id": "sandro_wife", "data": { "first name": "--?--", "last name": "", "gender": "F", "notes": "Esposa de Sandro Marques; nome desconhecido." }, "rels": { "spouses": ["sandro_m"], "children": ["sandro_son", "sandro_daughter"] } },
-  { "id": "sandro_son", "data": { "first name": "--?--", "last name": "Marques", "gender": "M", "notes": "Filho de Sandro Marques; nome desconhecido." }, "rels": { "parents": ["sandro_m", "sandro_wife"] } },
-  { "id": "sandro_daughter", "data": { "first name": "--?--", "last name": "Marques", "gender": "F", "notes": "Filha de Sandro Marques; nome desconhecido." }, "rels": { "parents": ["sandro_m", "sandro_wife"] } },
-  { "id": "carlo_m", "data": { "first name": "Carlo", "last name": "Marques", "gender": "M" }, "rels": { "parents": ["almerino", "odilia"], "spouses": ["carlo_wife"], "children": ["carlo_son", "carlo_daughter"] } },
-  { "id": "carlo_wife", "data": { "first name": "--?--", "last name": "", "gender": "F", "notes": "Esposa de Carlo Marques; nome desconhecido." }, "rels": { "spouses": ["carlo_m"], "children": ["carlo_son", "carlo_daughter"] } },
-  { "id": "carlo_son", "data": { "first name": "--?--", "last name": "Marques", "gender": "M", "notes": "Filho de Carlo Marques; nome desconhecido." }, "rels": { "parents": ["carlo_m", "carlo_wife"] } },
-  { "id": "carlo_daughter", "data": { "first name": "--?--", "last name": "Marques", "gender": "F", "notes": "Filha de Carlo Marques; nome desconhecido." }, "rels": { "parents": ["carlo_m", "carlo_wife"] } },
-  { "id": "helder_m", "data": { "first name": "Hélder", "last name": "Marques", "gender": "M" }, "rels": { "parents": ["almerino", "odilia"], "spouses": ["carolina_hm"], "children": ["helder_daughter"] } },
-  { "id": "carolina_hm", "data": { "first name": "Carolina", "last name": "", "gender": "F" }, "rels": { "spouses": ["helder_m"], "children": ["helder_daughter"] } },
-  { "id": "helder_daughter", "data": { "first name": "--?--", "last name": "Marques", "gender": "F", "notes": "Filha de Hélder Marques e Carolina; nome desconhecido." }, "rels": { "parents": ["helder_m", "carolina_hm"] } },
-  { "id": "almerino_partner2", "data": { "first name": "--?--", "last name": "", "gender": "F", "notes": "Segunda companheira de Almerino Rodrigues Marques; nome desconhecido." }, "rels": { "spouses": ["almerino"], "children": ["mariana_m2", "carolina_m2"] } },
-  { "id": "mariana_m2", "data": { "first name": "Mariana", "last name": "Marques", "gender": "F" }, "rels": { "parents": ["almerino", "almerino_partner2"] } },
-  { "id": "carolina_m2", "data": { "first name": "Carolina", "last name": "Marques", "gender": "F" }, "rels": { "parents": ["almerino", "almerino_partner2"] } },
-
-  { "id": "zelia", "data": { "first name": "Zélia", "last name": "Rodrigues Marques", "gender": "F" }, "rels": { "parents": ["jose_marques", "maria_rodrigues_cro"], "spouses": ["celestino_r"], "children": ["reinaldo_r", "michael_r", "suraida_r", "almerina_rc"] } },
-  { "id": "celestino_r", "data": { "first name": "Celestino", "last name": "Rodrigues", "gender": "M" }, "rels": { "spouses": ["zelia"], "children": ["reinaldo_r", "michael_r", "suraida_r", "almerina_rc"] } },
-  { "id": "reinaldo_r", "data": { "first name": "Reinaldo", "last name": "Rodrigues", "gender": "M", "notes": "Foi viver para a Holanda." }, "rels": { "parents": ["zelia", "celestino_r"], "spouses": ["ferdinand_r"] } },
-  { "id": "ferdinand_r", "data": { "first name": "Ferdinand", "last name": "", "gender": "M" }, "rels": { "spouses": ["reinaldo_r"] } },
-  { "id": "michael_r", "data": { "first name": "Michael", "last name": "Rodrigues", "gender": "M" }, "rels": { "parents": ["zelia", "celestino_r"] } },
-  { "id": "suraida_r", "data": { "first name": "Suraida", "last name": "Marques Rodrigues", "gender": "F" }, "rels": { "parents": ["zelia", "celestino_r"], "spouses": ["suraida_husband"], "children": ["vitoria_sr", "lorenzo_sr"] } },
-  { "id": "suraida_husband", "data": { "first name": "--?--", "last name": "", "gender": "M", "notes": "Brasileiro e do Curaçao; nome desconhecido." }, "rels": { "spouses": ["suraida_r"], "children": ["vitoria_sr", "lorenzo_sr"] } },
-  { "id": "vitoria_sr", "data": { "first name": "Vitória", "last name": "", "gender": "F" }, "rels": { "parents": ["suraida_r", "suraida_husband"] } },
-  { "id": "lorenzo_sr", "data": { "first name": "Lorenzo", "last name": "", "gender": "M" }, "rels": { "parents": ["suraida_r", "suraida_husband"] } },
-  { "id": "almerina_rc", "data": { "first name": "Almerina", "last name": "Rodrigues Costa", "gender": "F" }, "rels": { "parents": ["zelia", "celestino_r"], "spouses": ["jose_costa"], "children": ["liz_ancelly"] } },
-  { "id": "jose_costa", "data": { "first name": "José", "last name": "Costa", "gender": "M" }, "rels": { "spouses": ["almerina_rc"], "children": ["liz_ancelly"] } },
-  { "id": "liz_ancelly", "data": { "first name": "Liz-Ancelly", "last name": "da Silva Costa", "gender": "F", "notes": "Estudou Economia na Holanda." }, "rels": { "parents": ["almerina_rc", "jose_costa"] } },
-
-  { "id": "manuel_marques_pai", "data": { "first name": "Manuel", "last name": "Marques", "gender": "M" }, "rels": { "spouses": ["joana_mercedes_marques"], "children": ["jose_marques"] } },
-  { "id": "joana_mercedes_marques", "data": { "first name": "Joana das Mercês", "last name": "Marques", "gender": "F" }, "rels": { "spouses": ["manuel_marques_pai", "joana_partner2"], "children": ["jose_marques", "antonio_marques", "luis_marques", "joao_marques", "maria_marques", "joaninha"] } },
-  { "id": "joana_partner2", "data": { "first name": "--?--", "last name": "", "gender": "M", "notes": "Segundo companheiro de Joana das Mercês Marques; nome desconhecido." }, "rels": { "spouses": ["joana_mercedes_marques"], "children": ["antonio_marques", "luis_marques", "joao_marques", "maria_marques", "joaninha"] } },
-
-  { "id": "antonio_marques", "data": { "first name": "António", "last name": "Marques", "gender": "M" }, "rels": { "parents": ["joana_mercedes_marques", "joana_partner2"], "spouses": ["antonio_affair_partner", "conceicao_am"], "children": ["fatima_am", "antonio_am2", "elisabete_am", "olina_am"] } },
-  { "id": "antonio_affair_partner", "data": { "first name": "--?--", "last name": "", "gender": "F", "notes": "Teve um caso (não casamento) com António Marques; nome desconhecido." }, "rels": { "spouses": ["antonio_marques"], "children": ["fatima_am"] } },
-  { "id": "fatima_am", "data": { "first name": "Fátima", "last name": "Marques", "gender": "F" }, "rels": { "parents": ["antonio_marques", "antonio_affair_partner"] } },
-  { "id": "conceicao_am", "data": { "first name": "Conceição", "last name": "", "gender": "F" }, "rels": { "spouses": ["antonio_marques"], "children": ["antonio_am2", "elisabete_am", "olina_am"] } },
-  { "id": "antonio_am2", "data": { "first name": "António", "last name": "Marques", "gender": "M" }, "rels": { "parents": ["antonio_marques", "conceicao_am"] } },
-  { "id": "elisabete_am", "data": { "first name": "Elisabete", "last name": "Marques", "gender": "F" }, "rels": { "parents": ["antonio_marques", "conceicao_am"] } },
-  { "id": "olina_am", "data": { "first name": "Olina", "last name": "Marques", "gender": "F" }, "rels": { "parents": ["antonio_marques", "conceicao_am"], "spouses": ["jose_olina"], "children": ["rubina_olina"] } },
-  { "id": "jose_olina", "data": { "first name": "José", "last name": "", "gender": "M" }, "rels": { "spouses": ["olina_am"], "children": ["rubina_olina"] } },
-  { "id": "rubina_olina", "data": { "first name": "Rubina", "last name": "", "gender": "F" }, "rels": { "parents": ["olina_am", "jose_olina"], "spouses": ["rubina_husband"], "children": ["francisco_rubina"] } },
-  { "id": "rubina_husband", "data": { "first name": "--?--", "last name": "", "gender": "M", "notes": "Marido de Rubina; já falecido; nome desconhecido." }, "rels": { "spouses": ["rubina_olina"], "children": ["francisco_rubina"] } },
-  { "id": "francisco_rubina", "data": { "first name": "Francisco", "last name": "", "gender": "M" }, "rels": { "parents": ["rubina_olina", "rubina_husband"] } },
-
-  { "id": "luis_marques", "data": { "first name": "Luís", "last name": "Marques", "gender": "M" }, "rels": { "parents": ["joana_mercedes_marques", "joana_partner2"] } },
-
-  { "id": "joao_marques", "data": { "first name": "João", "last name": "Marques", "gender": "M", "notes": "Referido como \"João de cima\"." }, "rels": { "parents": ["joana_mercedes_marques", "joana_partner2"], "spouses": ["joao_marques_wife"], "children": ["lucia_jm", "bernardete_jm", "samuel_jm"] } },
-  { "id": "joao_marques_wife", "data": { "first name": "--?--", "last name": "", "gender": "F", "notes": "Esposa de João Marques; nome desconhecido." }, "rels": { "spouses": ["joao_marques"], "children": ["lucia_jm", "bernardete_jm", "samuel_jm"] } },
-  { "id": "lucia_jm", "data": { "first name": "Lúcia", "last name": "Marques", "gender": "F" }, "rels": { "parents": ["joao_marques", "joao_marques_wife"] } },
-  { "id": "bernardete_jm", "data": { "first name": "Bernardete", "last name": "Marques", "gender": "F" }, "rels": { "parents": ["joao_marques", "joao_marques_wife"] } },
-  { "id": "samuel_jm", "data": { "first name": "Samuel", "last name": "Marques", "gender": "--?--", "notes": "Fonte refere-se a estes três como \"filhas\" de João Marques, mas o nome Samuel sugere possível inconsistência na fonte." }, "rels": { "parents": ["joao_marques", "joao_marques_wife"] } },
-
-  { "id": "maria_marques", "data": { "first name": "Maria", "last name": "Marques", "gender": "F" }, "rels": { "parents": ["joana_mercedes_marques", "joana_partner2"] } },
-
-  { "id": "joaninha", "data": { "first name": "Joana", "last name": "Marques", "gender": "F", "notes": "Conhecida como \"Joaninha\"." }, "rels": { "parents": ["joana_mercedes_marques", "joana_partner2"], "spouses": ["joaninha_partner"], "children": ["leonel"] } },
-  { "id": "joaninha_partner", "data": { "first name": "--?--", "last name": "", "gender": "M", "notes": "Companheiro de Joaninha; nome desconhecido." }, "rels": { "spouses": ["joaninha"], "children": ["leonel"] } },
-  { "id": "leonel", "data": { "first name": "Leonel", "last name": "", "gender": "M" }, "rels": { "parents": ["joaninha", "joaninha_partner"] } },
-
-  { "id": "herminio", "data": { "first name": "Herminio", "last name": "de Sousa Almeida", "gender": "M" }, "rels": { "spouses": ["clarinda"], "children": ["rui", "luis_miguel"], "parents": ["amador_almeida", "isabela_almeida"] } },
-  { "id": "clarinda", "data": { "first name": "Clarinda", "last name": "Dos Santos Almeida", "gender": "F" }, "rels": { "spouses": ["herminio"], "children": ["rui", "luis_miguel"], "parents": ["benjamim_santos", "irene_santos"] } },
-  { "id": "luis_miguel", "data": { "first name": "Luís Miguel", "last name": "dos Santos Almeida", "gender": "M" }, "rels": { "parents": ["herminio", "clarinda"], "spouses": ["beatriz_lm"], "children": ["matias_almeida", "laura_almeida"] } },
-  { "id": "beatriz_lm", "data": { "first name": "Beatriz", "last name": "", "gender": "F" }, "rels": { "spouses": ["luis_miguel"], "children": ["matias_almeida", "laura_almeida"] } },
-  { "id": "matias_almeida", "data": { "first name": "Matias", "last name": "Almeida", "gender": "M" }, "rels": { "parents": ["luis_miguel", "beatriz_lm"] } },
-  { "id": "laura_almeida", "data": { "first name": "Laura", "last name": "Almeida", "gender": "F" }, "rels": { "parents": ["luis_miguel", "beatriz_lm"] } },
-
-  { "id": "benjamim_santos", "data": { "first name": "Benjamim", "last name": "dos Santos", "gender": "M" }, "rels": { "spouses": ["irene_santos"], "children": ["clarinda", "vitalina", "elisabete_santos", "marios_santos"] } },
-  { "id": "irene_santos", "data": { "first name": "Irene", "last name": "dos Santos", "gender": "F" }, "rels": { "spouses": ["benjamim_santos"], "children": ["clarinda", "vitalina", "elisabete_santos", "marios_santos"] } },
-
-  { "id": "vitalina", "data": { "first name": "Vitalina", "last name": "dos Santos Fernandes", "gender": "F" }, "rels": { "parents": ["benjamim_santos", "irene_santos"], "spouses": ["martinho_fernandes"], "children": ["carlos_fernandes", "marco_fernandes"] } },
-  { "id": "martinho_fernandes", "data": { "first name": "Martinho", "last name": "Fernandes", "gender": "M" }, "rels": { "spouses": ["vitalina"], "children": ["carlos_fernandes", "marco_fernandes"] } },
-  { "id": "carlos_fernandes", "data": { "first name": "Carlos", "last name": "Fernandes", "gender": "M" }, "rels": { "parents": ["vitalina", "martinho_fernandes"], "spouses": ["rita_fernandes"], "children": ["goncalo_fernandes", "catarina_fernandes"] } },
-  { "id": "rita_fernandes", "data": { "first name": "Rita", "last name": "", "gender": "F" }, "rels": { "spouses": ["carlos_fernandes"], "children": ["goncalo_fernandes", "catarina_fernandes"] } },
-  { "id": "goncalo_fernandes", "data": { "first name": "Gonçalo", "last name": "Fernandes", "gender": "M" }, "rels": { "parents": ["carlos_fernandes", "rita_fernandes"] } },
-  { "id": "catarina_fernandes", "data": { "first name": "Catarina", "last name": "Fernandes", "gender": "F" }, "rels": { "parents": ["carlos_fernandes", "rita_fernandes"] } },
-  { "id": "marco_fernandes", "data": { "first name": "Marco", "last name": "Fernandes", "gender": "M" }, "rels": { "parents": ["vitalina", "martinho_fernandes"], "spouses": ["joana_fernandes"], "children": ["marco_child1", "marco_child2"] } },
-  { "id": "joana_fernandes", "data": { "first name": "Joana", "last name": "", "gender": "F" }, "rels": { "spouses": ["marco_fernandes"], "children": ["marco_child1", "marco_child2"] } },
-  { "id": "marco_child1", "data": { "first name": "--?--", "last name": "Fernandes", "gender": "--?--", "notes": "Filho de Marco Fernandes e Joana; nome desconhecido." }, "rels": { "parents": ["marco_fernandes", "joana_fernandes"] } },
-  { "id": "marco_child2", "data": { "first name": "--?--", "last name": "Fernandes", "gender": "--?--", "notes": "Filho de Marco Fernandes e Joana; nome desconhecido." }, "rels": { "parents": ["marco_fernandes", "joana_fernandes"] } },
-
-  { "id": "elisabete_santos", "data": { "first name": "Elisabete", "last name": "dos Santos", "gender": "F" }, "rels": { "parents": ["benjamim_santos", "irene_santos"], "spouses": ["silverio"], "children": ["pedro_es", "sonia_santos"] } },
-  { "id": "silverio", "data": { "first name": "Silvério", "last name": "", "gender": "M" }, "rels": { "spouses": ["elisabete_santos"], "children": ["pedro_es", "sonia_santos"] } },
-  { "id": "pedro_es", "data": { "first name": "Pedro", "last name": "", "gender": "M" }, "rels": { "parents": ["elisabete_santos", "silverio"] } },
-  { "id": "sonia_santos", "data": { "first name": "Sónia", "last name": "", "gender": "F" }, "rels": { "parents": ["elisabete_santos", "silverio"], "spouses": ["sonia_husband"], "children": ["sonia_child1", "sonia_child2"] } },
-  { "id": "sonia_husband", "data": { "first name": "--?--", "last name": "", "gender": "M", "notes": "Marido de Sónia; nome desconhecido." }, "rels": { "spouses": ["sonia_santos"], "children": ["sonia_child1", "sonia_child2"] } },
-  { "id": "sonia_child1", "data": { "first name": "--?--", "last name": "", "gender": "--?--", "notes": "Filho de Sónia; nome desconhecido." }, "rels": { "parents": ["sonia_santos", "sonia_husband"] } },
-  { "id": "sonia_child2", "data": { "first name": "--?--", "last name": "", "gender": "--?--", "notes": "Filho de Sónia; nome desconhecido." }, "rels": { "parents": ["sonia_santos", "sonia_husband"] } },
-
-  { "id": "marios_santos", "data": { "first name": "Marios", "last name": "dos Santos", "gender": "M" }, "rels": { "parents": ["benjamim_santos", "irene_santos"], "spouses": ["clara_marios"], "children": ["rute_santos", "claudia_santos"] } },
-  { "id": "clara_marios", "data": { "first name": "Clara", "last name": "", "gender": "F" }, "rels": { "spouses": ["marios_santos"], "children": ["rute_santos", "claudia_santos"] } },
-  { "id": "rute_santos", "data": { "first name": "Rute", "last name": "", "gender": "F" }, "rels": { "parents": ["marios_santos", "clara_marios"], "spouses": ["antonio_rute"], "children": ["andre_rute"] } },
-  { "id": "antonio_rute", "data": { "first name": "António", "last name": "", "gender": "M", "notes": "Nome incerto no original (com ponto de interrogação)." }, "rels": { "spouses": ["rute_santos"], "children": ["andre_rute"] } },
-  { "id": "andre_rute", "data": { "first name": "André", "last name": "", "gender": "M" }, "rels": { "parents": ["rute_santos", "antonio_rute"] } },
-  { "id": "claudia_santos", "data": { "first name": "Claudia", "last name": "dos Santos", "gender": "F" }, "rels": { "parents": ["marios_santos", "clara_marios"] } },
-
-  { "id": "antonio_amador_almeida", "data": { "first name": "António Amador", "last name": "de Almeida", "gender": "M" }, "rels": { "parents": ["amador_almeida", "isabela_almeida"], "spouses": ["teresa_aa"], "children": ["sofia_almeida", "carla_almeida", "nuno_goncalo_almeida"] } },
-  { "id": "teresa_aa", "data": { "first name": "Teresa", "last name": "", "gender": "F" }, "rels": { "spouses": ["antonio_amador_almeida"], "children": ["sofia_almeida", "carla_almeida", "nuno_goncalo_almeida"] } },
-  { "id": "sofia_almeida", "data": { "first name": "Sofia", "last name": "de Almeida", "gender": "F" }, "rels": { "parents": ["antonio_amador_almeida", "teresa_aa"], "spouses": ["francisco_sofia"], "children": ["mafalda_sf", "marta_sf", "tomas_sf"] } },
-  { "id": "francisco_sofia", "data": { "first name": "Francisco", "last name": "", "gender": "M" }, "rels": { "spouses": ["sofia_almeida"], "children": ["mafalda_sf", "marta_sf", "tomas_sf"] } },
-  { "id": "mafalda_sf", "data": { "first name": "Mafalda", "last name": "", "gender": "F" }, "rels": { "parents": ["sofia_almeida", "francisco_sofia"] } },
-  { "id": "marta_sf", "data": { "first name": "Marta", "last name": "", "gender": "F" }, "rels": { "parents": ["sofia_almeida", "francisco_sofia"] } },
-  { "id": "tomas_sf", "data": { "first name": "Tomás", "last name": "", "gender": "M" }, "rels": { "parents": ["sofia_almeida", "francisco_sofia"] } },
-  { "id": "carla_almeida", "data": { "first name": "Carla", "last name": "", "gender": "F" }, "rels": { "parents": ["antonio_amador_almeida", "teresa_aa"], "spouses": ["carla_husband"], "children": ["sofia_carla", "carla_daughter2"] } },
-  { "id": "carla_husband", "data": { "first name": "--?--", "last name": "", "gender": "M", "notes": "Marido de Carla; nome desconhecido." }, "rels": { "spouses": ["carla_almeida"], "children": ["sofia_carla", "carla_daughter2"] } },
-  { "id": "sofia_carla", "data": { "first name": "Sofia", "last name": "", "gender": "F" }, "rels": { "parents": ["carla_almeida", "carla_husband"] } },
-  { "id": "carla_daughter2", "data": { "first name": "--?--", "last name": "", "gender": "F", "notes": "Segunda filha de Carla; nome desconhecido." }, "rels": { "parents": ["carla_almeida", "carla_husband"] } },
-  { "id": "nuno_goncalo_almeida", "data": { "first name": "Nuno Gonçalo", "last name": "de Almeida", "gender": "M" }, "rels": { "parents": ["antonio_amador_almeida", "teresa_aa"], "spouses": ["claudia_ng"], "children": ["henrique_ng", "ng_daughter"] } },
-  { "id": "claudia_ng", "data": { "first name": "Claudia", "last name": "", "gender": "F" }, "rels": { "spouses": ["nuno_goncalo_almeida"], "children": ["henrique_ng", "ng_daughter"] } },
-  { "id": "henrique_ng", "data": { "first name": "Henrique", "last name": "", "gender": "M" }, "rels": { "parents": ["nuno_goncalo_almeida", "claudia_ng"] } },
-  { "id": "ng_daughter", "data": { "first name": "--?--", "last name": "", "gender": "F", "notes": "Filha de Nuno Gonçalo de Almeida e Claudia; nome desconhecido." }, "rels": { "parents": ["nuno_goncalo_almeida", "claudia_ng"] } },
-
-  { "id": "jose_sousa_almeida", "data": { "first name": "José", "last name": "Sousa Almeida", "gender": "M" }, "rels": { "parents": ["amador_almeida", "isabela_almeida"], "spouses": ["carmina_jsa"], "children": ["graca_almeida", "cristina_almeida"] } },
-  { "id": "carmina_jsa", "data": { "first name": "Carmina", "last name": "", "gender": "F" }, "rels": { "spouses": ["jose_sousa_almeida"], "children": ["graca_almeida", "cristina_almeida"] } },
-  { "id": "graca_almeida", "data": { "first name": "Graça", "last name": "de Almeida", "gender": "F", "notes": "Emigrada no Luxemburgo. Divorciou-se do primeiro marido e casou-se de novo." }, "rels": { "parents": ["jose_sousa_almeida", "carmina_jsa"], "spouses": ["graca_husband1", "graca_husband2"], "children": ["tania_almeida2"] } },
-  { "id": "graca_husband1", "data": { "first name": "--?--", "last name": "", "gender": "M", "notes": "Primeiro marido de Graça de Almeida; nome desconhecido." }, "rels": { "spouses": ["graca_almeida"], "children": ["tania_almeida2"] } },
-  { "id": "tania_almeida2", "data": { "first name": "Tânia", "last name": "Almeida", "gender": "F" }, "rels": { "parents": ["graca_almeida", "graca_husband1"] } },
-  { "id": "graca_husband2", "data": { "first name": "--?--", "last name": "", "gender": "M", "notes": "Segundo marido de Graça de Almeida; nome desconhecido." }, "rels": { "spouses": ["graca_almeida"] } },
-  { "id": "cristina_almeida", "data": { "first name": "Cristina", "last name": "Almeida", "gender": "F", "notes": "Emigrada na Suíça." }, "rels": { "parents": ["jose_sousa_almeida", "carmina_jsa"] } },
-
-  { "id": "amador_almeida", "data": { "first name": "Amador", "last name": "de Almeida", "gender": "M" }, "rels": { "spouses": ["isabela_almeida"], "children": ["herminio", "antonio_amador_almeida", "jose_sousa_almeida", "herminio_sibling_unknown"] } },
-  { "id": "isabela_almeida", "data": { "first name": "Isabela", "last name": "", "gender": "F" }, "rels": { "spouses": ["amador_almeida"], "children": ["herminio", "antonio_amador_almeida", "jose_sousa_almeida", "herminio_sibling_unknown"] } },
-  { "id": "herminio_sibling_unknown", "data": { "first name": "--?--", "last name": "de Almeida", "gender": "--?--", "notes": "Terceiro irmão de Herminio de Sousa Almeida; nome desconhecido." }, "rels": { "parents": ["amador_almeida", "isabela_almeida"] } }
+  {
+    "id": "joao_filipe",
+    "data": {
+      "first name": "João Filipe",
+      "last name": "Silva de Almeida",
+      "gender": "M",
+      "born": "19 July 2002"
+    },
+    "rels": {
+      "parents": [
+        "rui",
+        "tania"
+      ]
+    }
+  },
+  {
+    "id": "david",
+    "data": {
+      "first name": "David",
+      "last name": "Silva de Almeida",
+      "gender": "M",
+      "born": "20 September 2004"
+    },
+    "rels": {
+      "parents": [
+        "rui",
+        "tania"
+      ]
+    }
+  },
+  {
+    "id": "rui",
+    "data": {
+      "first name": "Rui Manuel",
+      "last name": "dos Santos Almeida",
+      "gender": "M",
+      "born": "27 Janeiro 1970",
+      "notes": "Origem Aveiro — informação familiar não confirmada por registo primário."
+    },
+    "rels": {
+      "spouses": [
+        "tania"
+      ],
+      "children": [
+        "joao_filipe",
+        "david"
+      ],
+      "parents": [
+        "herminio",
+        "clarinda"
+      ]
+    }
+  },
+  {
+    "id": "tania",
+    "data": {
+      "first name": "Tânia",
+      "last name": "José Marques Silva de Almeida",
+      "gender": "F",
+      "born": "13 Setembro 1974"
+    },
+    "rels": {
+      "spouses": [
+        "rui"
+      ],
+      "children": [
+        "joao_filipe",
+        "david"
+      ],
+      "parents": [
+        "martinho",
+        "cidalia"
+      ]
+    }
+  },
+  {
+    "id": "martinho",
+    "data": {
+      "first name": "Martinho",
+      "last name": "Gomes da Silva",
+      "gender": "M",
+      "born": "c. 1935",
+      "residence": "Sítio do Boliqueime, Santo António, Funchal",
+      "died": "4 Março 1998",
+      "job": "Trabalhador agrícola",
+      "married": "31 Outubro 1960, Santo António, Funchal",
+      "notes": "Casou em 31 de Outubro de 1960, na igreja de Santo António (CRC Funchal, n.º 641); no registo consta como trabalhador agrícola, com 25 anos, residente no sítio do Boliqueime. Data de óbito no averbamento do registo de casamento (leitura). Pais confirmados pelo registo de casamento de 1960: João Gomes da Silva + Maria de Jesus da Silva, ambos já falecidos.",
+      "sources": "Casamento: CRC Funchal, Liv. 4030 f. 642 (n.º 641/1960) — https://arquivo-abm.madeira.gov.pt/descriptions/699099",
+      "first_name": "Martinho",
+      "last_name": "Gomes da Silva",
+      "born_place": "Sítio do Boliqueime, Santo António, Funchal"
+    },
+    "rels": {
+      "spouses": [
+        "cidalia"
+      ],
+      "children": [
+        "tania",
+        "edgar",
+        "ivo",
+        "magna",
+        "mariano",
+        "nuno"
+      ],
+      "parents": [
+        "joao_gomes_da_silva",
+        "maria_de_jesus_da_silva_wife"
+      ]
+    }
+  },
+  {
+    "id": "cidalia",
+    "data": {
+      "first name": "Cidália",
+      "last name": "Rodrigues Marques",
+      "gender": "F",
+      "born": "c. 1942",
+      "residence": "Sítio da Chamorra, Santo António, Funchal",
+      "job": "Doméstica",
+      "married": "31 Outubro 1960, Santo António, Funchal",
+      "notes": "No casamento de 1960 consta como doméstica, com 18 anos, residente no sítio da Chamorra, Santo António; o pai, José Marques, residia em Curaçau e a mãe, Maria, na Chamorra.",
+      "sources": "Casamento: CRC Funchal, Liv. 4030 f. 642 (n.º 641/1960) — https://arquivo-abm.madeira.gov.pt/descriptions/699099"
+    },
+    "rels": {
+      "spouses": [
+        "martinho"
+      ],
+      "children": [
+        "tania",
+        "edgar",
+        "ivo",
+        "magna",
+        "mariano",
+        "nuno"
+      ],
+      "parents": [
+        "jose_marques",
+        "maria_rodrigues_cro"
+      ]
+    }
+  },
+  {
+    "id": "edgar",
+    "data": {
+      "first name": "José Edgar",
+      "last name": "Marques da Silva",
+      "gender": "M"
+    },
+    "rels": {
+      "parents": [
+        "martinho",
+        "cidalia"
+      ],
+      "spouses": [
+        "regina"
+      ],
+      "children": [
+        "pedro_ns",
+        "lucas_ns"
+      ]
+    }
+  },
+  {
+    "id": "ivo",
+    "data": {
+      "first name": "Ivo José",
+      "last name": "Marques da Silva",
+      "gender": "M",
+      "died": "2018",
+      "notes": "Morreu internado com esquizofrenia."
+    },
+    "rels": {
+      "parents": [
+        "martinho",
+        "cidalia"
+      ]
+    }
+  },
+  {
+    "id": "magna",
+    "data": {
+      "first name": "Magna José",
+      "last name": "Marques Silva Vasconcelos",
+      "gender": "F",
+      "born": "7 Outubro 1965"
+    },
+    "rels": {
+      "parents": [
+        "martinho",
+        "cidalia"
+      ],
+      "spouses": [
+        "paulo_v"
+      ],
+      "children": [
+        "sara_v",
+        "rui_v",
+        "antonio_v"
+      ]
+    }
+  },
+  {
+    "id": "mariano",
+    "data": {
+      "first name": "Mariano José",
+      "last name": "Marques da Silva",
+      "gender": "M",
+      "born": "21 Setembro 1971",
+      "died": "2004",
+      "notes": "Morreu de pneumonia."
+    },
+    "rels": {
+      "parents": [
+        "martinho",
+        "cidalia"
+      ],
+      "spouses": [
+        "luisa_f"
+      ],
+      "children": [
+        "marta_fs"
+      ]
+    }
+  },
+  {
+    "id": "nuno",
+    "data": {
+      "first name": "Nuno Rodrigo",
+      "last name": "Marques da Silva",
+      "gender": "M",
+      "born": "17 Março 1980"
+    },
+    "rels": {
+      "parents": [
+        "martinho",
+        "cidalia"
+      ]
+    }
+  },
+  {
+    "id": "regina",
+    "data": {
+      "first name": "Regina",
+      "last name": "Nascimento Silva",
+      "gender": "F"
+    },
+    "rels": {
+      "spouses": [
+        "edgar"
+      ],
+      "children": [
+        "pedro_ns",
+        "lucas_ns"
+      ]
+    }
+  },
+  {
+    "id": "pedro_ns",
+    "data": {
+      "first name": "Pedro",
+      "last name": "Nascimento Silva",
+      "gender": "M"
+    },
+    "rels": {
+      "parents": [
+        "edgar",
+        "regina"
+      ],
+      "spouses": [
+        "pedro_ns_wife"
+      ]
+    }
+  },
+  {
+    "id": "pedro_ns_wife",
+    "data": {
+      "first name": "--?--",
+      "last name": "",
+      "gender": "F",
+      "notes": "Esposa de Pedro Nascimento Silva; nome desconhecido."
+    },
+    "rels": {
+      "spouses": [
+        "pedro_ns"
+      ]
+    }
+  },
+  {
+    "id": "lucas_ns",
+    "data": {
+      "first name": "Lucas",
+      "last name": "Nascimento Silva",
+      "gender": "M"
+    },
+    "rels": {
+      "parents": [
+        "edgar",
+        "regina"
+      ]
+    }
+  },
+  {
+    "id": "paulo_v",
+    "data": {
+      "first name": "Paulo",
+      "last name": "Vasconcelos",
+      "gender": "M"
+    },
+    "rels": {
+      "spouses": [
+        "magna"
+      ],
+      "children": [
+        "sara_v",
+        "rui_v",
+        "antonio_v"
+      ]
+    }
+  },
+  {
+    "id": "sara_v",
+    "data": {
+      "first name": "Sara Isabel",
+      "last name": "Silva Vasconcelos",
+      "gender": "F"
+    },
+    "rels": {
+      "parents": [
+        "magna",
+        "paulo_v"
+      ]
+    }
+  },
+  {
+    "id": "rui_v",
+    "data": {
+      "first name": "Rui Martinho",
+      "last name": "Silva Vasconcelos",
+      "gender": "M"
+    },
+    "rels": {
+      "parents": [
+        "magna",
+        "paulo_v"
+      ]
+    }
+  },
+  {
+    "id": "antonio_v",
+    "data": {
+      "first name": "António",
+      "last name": "Silva Vasconcelos",
+      "gender": "M"
+    },
+    "rels": {
+      "parents": [
+        "magna",
+        "paulo_v"
+      ]
+    }
+  },
+  {
+    "id": "luisa_f",
+    "data": {
+      "first name": "Luisa",
+      "last name": "Fosquinha",
+      "gender": "F"
+    },
+    "rels": {
+      "spouses": [
+        "mariano"
+      ],
+      "children": [
+        "marta_fs"
+      ]
+    }
+  },
+  {
+    "id": "marta_fs",
+    "data": {
+      "first name": "Marta",
+      "last name": "Fosquinha Silva",
+      "gender": "F"
+    },
+    "rels": {
+      "parents": [
+        "mariano",
+        "luisa_f"
+      ],
+      "spouses": [
+        "sabrina_s"
+      ]
+    }
+  },
+  {
+    "id": "sabrina_s",
+    "data": {
+      "first name": "Sabrina",
+      "last name": "Silva",
+      "gender": "F",
+      "notes": "Brasileira."
+    },
+    "rels": {
+      "spouses": [
+        "marta_fs"
+      ]
+    }
+  },
+  {
+    "id": "jose_silva_pai",
+    "data": {
+      "first name": "José",
+      "last name": "Gomes da Silva",
+      "gender": "M",
+      "job": "Carpinteiro",
+      "notes": "Avô de Martinho Gomes da Silva. Carpinteiro (memória familiar, não comprovada). Morreu de alcoolismo, ainda novo. Pai de João Gomes da Silva (b. 1893, bapt. 24 Aug 1893, Santo António) — confirmado pelo registo de baptismo (FamilySearch).",
+      "first_name": "José",
+      "sources": "Baptismo do neto João: FamilySearch, Madeira Catholic Church Records 1044-1990 — https://www.familysearch.org/ark:/61903/1:1:6NG8-VNDD?lang=en"
+    },
+    "rels": {
+      "spouses": [
+        "maria_mae_martinho"
+      ],
+      "children": [
+        "joao_gomes_da_silva"
+      ],
+      "parents": [
+        "manoel_gomes_da_silva",
+        "maria_da_silva"
+      ]
+    }
+  },
+  {
+    "id": "maria_mae_martinho",
+    "data": {
+      "first name": "Maria",
+      "last name": "de Jesus da Silva",
+      "gender": "F",
+      "first_name": "Maria",
+      "notes": "Avó de Martinho Gomes da Silva. Casada com José Gomes da Silva (carpinteiro, memória familiar não comprovada). Mãe de João Gomes da Silva (b. 1893, Santo António) — confirmado pelo registo de baptismo (FamilySearch)."
+    },
+    "rels": {
+      "spouses": [
+        "jose_silva_pai"
+      ],
+      "children": [
+        "joao_gomes_da_silva"
+      ],
+      "parents": [
+        "jose_gomes_camacho",
+        "maria_de_jesus_camacho"
+      ]
+    }
+  },
+  {
+    "id": "joao_gs",
+    "data": {
+      "first name": "João",
+      "last name": "Gomes da Silva",
+      "gender": "M",
+      "notes": "Teve 7 filhos; todos vivem nos Estados Unidos (Massachusetts). Registo de imigração 1915 Boston (S.S. Canopic, da Madeira, Dez 1915) dá nascimento c. 1897, pais João + Maria de Jesus — conflita com o baptismo de 1893 (pais José + Maria de Jesus). Não é possível confirmar que é a mesma pessoa. Mantenha-se separado do João b. 1893, pai de Martinho.",
+      "first_name": "João",
+      "last_name": "Gomes da Silva"
+    },
+    "rels": {
+      "parents": [],
+      "children": [
+        "joao_gs_child1",
+        "joao_gs_child2",
+        "joao_gs_child3",
+        "joao_gs_child4",
+        "joao_gs_child5",
+        "joao_gs_child6",
+        "joao_gs_child7"
+      ]
+    }
+  },
+  {
+    "id": "joao_gs_child1",
+    "data": {
+      "first name": "--?--",
+      "last name": "Gomes da Silva",
+      "gender": "--?--",
+      "notes": "Um dos 7 filhos de João Gomes da Silva; vive nos EUA (Massachusetts)."
+    },
+    "rels": {
+      "parents": [
+        "joao_gs"
+      ]
+    }
+  },
+  {
+    "id": "joao_gs_child2",
+    "data": {
+      "first name": "--?--",
+      "last name": "Gomes da Silva",
+      "gender": "--?--",
+      "notes": "Um dos 7 filhos de João Gomes da Silva; vive nos EUA (Massachusetts)."
+    },
+    "rels": {
+      "parents": [
+        "joao_gs"
+      ]
+    }
+  },
+  {
+    "id": "joao_gs_child3",
+    "data": {
+      "first name": "--?--",
+      "last name": "Gomes da Silva",
+      "gender": "--?--",
+      "notes": "Um dos 7 filhos de João Gomes da Silva; vive nos EUA (Massachusetts)."
+    },
+    "rels": {
+      "parents": [
+        "joao_gs"
+      ]
+    }
+  },
+  {
+    "id": "joao_gs_child4",
+    "data": {
+      "first name": "--?--",
+      "last name": "Gomes da Silva",
+      "gender": "--?--",
+      "notes": "Um dos 7 filhos de João Gomes da Silva; vive nos EUA (Massachusetts)."
+    },
+    "rels": {
+      "parents": [
+        "joao_gs"
+      ]
+    }
+  },
+  {
+    "id": "joao_gs_child5",
+    "data": {
+      "first name": "--?--",
+      "last name": "Gomes da Silva",
+      "gender": "--?--",
+      "notes": "Um dos 7 filhos de João Gomes da Silva; vive nos EUA (Massachusetts)."
+    },
+    "rels": {
+      "parents": [
+        "joao_gs"
+      ]
+    }
+  },
+  {
+    "id": "joao_gs_child6",
+    "data": {
+      "first name": "--?--",
+      "last name": "Gomes da Silva",
+      "gender": "--?--",
+      "notes": "Um dos 7 filhos de João Gomes da Silva; vive nos EUA (Massachusetts)."
+    },
+    "rels": {
+      "parents": [
+        "joao_gs"
+      ]
+    }
+  },
+  {
+    "id": "joao_gs_child7",
+    "data": {
+      "first name": "--?--",
+      "last name": "Gomes da Silva",
+      "gender": "--?--",
+      "notes": "Um dos 7 filhos de João Gomes da Silva; vive nos EUA (Massachusetts)."
+    },
+    "rels": {
+      "parents": [
+        "joao_gs"
+      ]
+    }
+  },
+  {
+    "id": "vera_gs",
+    "data": {
+      "first name": "Vera",
+      "last name": "Gomes da Silva",
+      "gender": "F",
+      "notes": "Bapt. 3 Setembro 1915, pais António Gomes da Silva + Maria de Jesus (índice). Não são filhos de José Gomes da Silva + Maria de Jesus da Silva — são de um António Gomes da Silva diferente (não confundir com António Gomes da Silva + Joana da Encarnação, pais de Joana das Mercês)."
+    },
+    "rels": {
+      "parents": []
+    }
+  },
+  {
+    "id": "maria_ags",
+    "data": {
+      "first name": "Maria Ascenção",
+      "last name": "Gomes da Silva",
+      "gender": "F",
+      "notes": "Maria Ascenção — não encontrada nos registos pesquisados. Não é filha de José Gomes da Silva + Maria de Jesus da Silva (baseado em registos disponíveis)."
+    },
+    "rels": {
+      "parents": []
+    }
+  },
+  {
+    "id": "olivia_gs",
+    "data": {
+      "first name": "Olivia",
+      "last name": "Gomes da Silva",
+      "gender": "F",
+      "notes": "Bapt. 13 Janeiro 1902, pais António Gomes da Silva + Maria de Jesus (índice). Não são filhos de José Gomes da Silva + Maria de Jesus da Silva — são de um António Gomes da Silva diferente."
+    },
+    "rels": {
+      "parents": []
+    }
+  },
+  {
+    "id": "jose_marques",
+    "data": {
+      "first name": "José",
+      "last name": "Marques",
+      "gender": "M",
+      "born": "27 Julho 1913",
+      "born place": "Sítio do Trapiche, Santo António, Funchal",
+      "died": "18 Dezembro 1984",
+      "job": "Barbeiro e agricultor; trabalhava vimes.",
+      "married": "19 Outubro 1939, Funchal",
+      "notes": "Emigrou para o Curaçao; trabalhou numa refinaria. No casamento de 1939 consta como agricultor, no sítio do Trapiche, Santo António, com 26 anos. Em 1960, no casamento da filha Cidália, consta a residir em Curaçau. Óbito de 18 de Dezembro de 1984 em Curaçao — confirmado com imagem (Registo Civil de Aruba 1823-2004, FamilySearch): nascido 1913, pai Manuel Marques, mãe Joana Marques, cônjuge Maria Rodrigues Cró.",
+      "sources": "Nascimento: CRC Funchal, Liv. 4166 f. 441 (n.º 881/1913) — https://arquivo-abm.madeira.gov.pt/descriptions/2585401; Casamento: CRC Funchal, Liv. 92 f. 423 (n.º 420/1939) — https://arquivo-abm.madeira.gov.pt/descriptions/704337; Óbito: Registo Civil de Aruba 1823-2004 (imagem) — https://www.familysearch.org/ark:/61903/1:1:6PMK-LRQY?lang=en",
+      "first_name": "José",
+      "last_name": "Marques",
+      "died place": "Curaçao"
+    },
+    "rels": {
+      "spouses": [
+        "maria_rodrigues_cro"
+      ],
+      "children": [
+        "cidalia",
+        "nivalda",
+        "almerino",
+        "zelia"
+      ],
+      "parents": [
+        "manuel_marques_pai",
+        "joana_mercedes_marques"
+      ]
+    }
+  },
+  {
+    "id": "maria_rodrigues_cro",
+    "data": {
+      "first name": "Maria",
+      "last name": "Rodrigues Cró",
+      "gender": "F",
+      "born": "18 Dezembro 1916",
+      "born place": "Santo António, Funchal",
+      "residence": "Sítio da Chamorra, Santo António, Funchal",
+      "job": "Massagista e bordadeira; criava galinhas e vendia ovos.",
+      "married": "19 Outubro 1939, Funchal",
+      "notes": "Registo de nascimento n.º 1567/1916 (índice rico): pais Manuel Rodrigues Cró + Virgínia Rodrigues; avós paternos Manuel Rodrigues Cró (mais velho) + Virgínia de Jesus; avós maternos João Andrade + Maria Matilde Fernandes Neves. Fazia rezas para afastar o mau-olhado. No casamento de 1939 consta como natural de Santo António, sítio da Chamorra, com cerca de 22 anos; em 1960 vivia no sítio da Chamorra. Apelido varia Rodrigues vs de Jesus — não comprovado. Árvore secundária MyHeritage (OYYV72IGWVXVOEOMNREITJUM3ZDFZTA-1-530297) lista irmãos Manuel, António e José — pista de árvore de primo, não confirmada por registo primário; não criar nós.",
+      "sources": "Nascimento (índice): Santo António, n.º 1567/1916 — https://arquivo-abm.madeira.gov.pt/descriptions/2591640; Casamento: CRC Funchal, Liv. 92 f. 423 (n.º 420/1939) — https://arquivo-abm.madeira.gov.pt/descriptions/704337; MyHeritage (árvore secundária): https://www.myheritage.com.pt/research/collection/myheritage-family-trees/colid-1?itemId=OYYV72IGWVXVOEOMNREITJUM3ZDFZTA-1-530297&action=showRecord",
+      "first_name": "Maria",
+      "last_name": "Rodrigues Cró"
+    },
+    "rels": {
+      "spouses": [
+        "jose_marques"
+      ],
+      "children": [
+        "cidalia",
+        "nivalda",
+        "almerino",
+        "zelia"
+      ],
+      "parents": [
+        "manuel_cro",
+        "virginia_jesus"
+      ]
+    }
+  },
+  {
+    "id": "nivalda",
+    "data": {
+      "first name": "Nivalda",
+      "last name": "Rodrigues Marques Rebolo",
+      "gender": "F"
+    },
+    "rels": {
+      "parents": [
+        "jose_marques",
+        "maria_rodrigues_cro"
+      ]
+    }
+  },
+  {
+    "id": "manuel_cro",
+    "data": {
+      "first name": "Manuel",
+      "last name": "Cró",
+      "gender": "M",
+      "born": "c. 1881",
+      "born place": "Santo António, Funchal",
+      "job": "Trabalhador",
+      "married": "25 Abril 1910, Santo António, Funchal",
+      "notes": "Bêbado; morreu porque adormeceu embriagado numa levada e, com o frio da água, apanhou uma pneumonia da qual morreu. No casamento de 1910 consta como trabalhador, com 29 anos, natural de Santo António, filho de Manuel Rodrigues Cró e de Virgínia de Jesus (casal mais velho, com os mesmos nomes). Pais primários autoritativos: Manuel Rodrigues Cró (mais velho) + Virgínia de Jesus Camacho. Variante secundária em árvores (MyHeritage/Geneall) regista pais como Manuel Rodrigues Cró + Luísa Gomes Camacho, irmãos António, Augusta (1887) e Luísa — não fundir; registos primários prevalecem.",
+      "sources": "Casamento: Santo António, Liv. 6720A f. 10 (1910) — https://arquivo-abm.madeira.gov.pt/descriptions/400647; Geneall (secundário): https://geneall.net/en/name/888765/manuel-rodrigues-cro/"
+    },
+    "rels": {
+      "spouses": [
+        "virginia_jesus"
+      ],
+      "children": [
+        "maria_rodrigues_cro",
+        "joao_silvino_cro",
+        "alfredo_rodrigues_cro_1914",
+        "jaime_rodrigues_cro"
+      ],
+      "parents": [
+        "manuel_rodrigues_cro_senior",
+        "virginia_jesus_senior"
+      ]
+    }
+  },
+  {
+    "id": "virginia_jesus",
+    "data": {
+      "first name": "Virgínia",
+      "last name": "de Jesus",
+      "gender": "F",
+      "born": "c. 1887",
+      "job": "Empregada no serviço doméstico",
+      "married": "25 Abril 1910, Santo António, Funchal",
+      "notes": "No casamento de 1910 consta como empregada no serviço doméstico, com 23 anos. No casamento da filha Maria (1939) surge como Virgínia Rodrigues. Pode ser Virgínia Andrade (b. Janeiro 1888, bapt. 5 Fevereiro 1888, pais João d'Andrade + Maria Mathilde Fernandes Neves); mudança de apelido não comprovada (f.10v em falta). Ver nó virginia_andrade; manter separado até haver prova. Alfredo (10 Agosto 1914) registo de nascimento confirma os pais de Virgínia como avós maternos: João de Andrade + Maria Mathilde Fernandes Neves (ABM, PT/ABM/CRCFUN/001/00020/000992, Liv. 4172, f. 497); reforça, sem por si só provar, a possível identidade com Virgínia Andrade. Jaime (15 Janeiro 1919) registo de nascimento confirma os pais de Virgínia como avós maternos: João de Andrade + Maria Mathilde Fernandes Neves (ABM, PT/ABM/CRCFUN/001/00042/000102, Liv. 4198, f. 52); reforça, sem por si só provar, a possível identidade com Virgínia Andrade.",
+      "sources": "Casamento: Santo António, Liv. 6720A f. 10 (1910) — https://arquivo-abm.madeira.gov.pt/descriptions/400647"
+    },
+    "rels": {
+      "spouses": [
+        "manuel_cro"
+      ],
+      "children": [
+        "maria_rodrigues_cro",
+        "joao_silvino_cro",
+        "alfredo_rodrigues_cro_1914",
+        "jaime_rodrigues_cro"
+      ],
+      "parents": [
+        "joao_andrade",
+        "maria_matilde_fernandes_neves"
+      ]
+    }
+  },
+  {
+    "id": "joao_silvino_cro",
+    "data": {
+      "first name": "João Silvino",
+      "last name": "Cró",
+      "gender": "M"
+    },
+    "rels": {
+      "parents": [
+        "manuel_cro",
+        "virginia_jesus"
+      ]
+    }
+  },
+  {
+    "id": "manuel_rodrigues_cro_senior",
+    "data": {
+      "first name": "Manuel",
+      "last name": "Rodrigues Cró",
+      "gender": "M",
+      "notes": "Pai de Manuel Cró, indicado no registo de casamento deste (1910); casado com Virgínia de Jesus. Não confundir com o filho, também Manuel Rodrigues Cró. Ocupação: trabalhador (baptismo de Alfredo, 1888). Pais: Manuel Gomes Camacho + Anna de Jesus (confirmado, FamilySearch). Variante secundária (MyHeritage/Geneall): mãe Luísa Gomes Camacho — registos primários (ABM/FamilySearch) são autoritativos: cônjuge confirmada Virgínia de Jesus Camacho. Parents linked to existing Manuel Gomes Camacho + Anna de Jesus nodes, as reported from the FamilySearch baptism evidence; secondary “Ana Rosa” variant remains unresolved.",
+      "sources": "Casamento do filho: Santo António, Liv. 6720A f. 10 (1910) — https://arquivo-abm.madeira.gov.pt/descriptions/400647; Baptismo do filho Alfredo: FamilySearch (imagem) — https://www.familysearch.org/ark:/61903/1:1:6NG8-HZYL?lang=en",
+      "job": "Trabalhador"
+    },
+    "rels": {
+      "spouses": [
+        "virginia_jesus_senior"
+      ],
+      "children": [
+        "manuel_cro",
+        "alfredo_rodrigues_cro",
+        "maria_cro_senior",
+        "antonio_cro_senior",
+        "antonia_cro_senior",
+        "joao_rodrigues_cro_senior"
+      ],
+      "parents": [
+        "manuel_gomes_camacho",
+        "anna_de_jesus"
+      ]
+    }
+  },
+  {
+    "id": "virginia_jesus_senior",
+    "data": {
+      "first name": "Virgínia",
+      "last name": "de Jesus",
+      "gender": "F",
+      "notes": "Mãe de Manuel Cró, indicada no registo de casamento deste (1910); casada com Manuel Rodrigues Cró. Não confundir com a nora, também Virgínia de Jesus. Nome completo nos registos primários: Virgínia de Jesus Camacho. Distinguir da variante secundária de árvores (MyHeritage/Geneall) que lista \"Luísa Gomes Camacho\" como mãe do Manuel mais velho.",
+      "sources": "Casamento do filho: Santo António, Liv. 6720A f. 10 (1910) — https://arquivo-abm.madeira.gov.pt/descriptions/400647"
+    },
+    "rels": {
+      "spouses": [
+        "manuel_rodrigues_cro_senior"
+      ],
+      "children": [
+        "manuel_cro",
+        "alfredo_rodrigues_cro",
+        "maria_cro_senior",
+        "antonio_cro_senior",
+        "antonia_cro_senior",
+        "joao_rodrigues_cro_senior"
+      ]
+    }
+  },
+  {
+    "id": "almerino",
+    "data": {
+      "first name": "Almerino",
+      "last name": "Rodrigues Marques",
+      "gender": "M"
+    },
+    "rels": {
+      "parents": [
+        "jose_marques",
+        "maria_rodrigues_cro"
+      ],
+      "spouses": [
+        "odilia",
+        "almerino_partner2"
+      ],
+      "children": [
+        "sandro_m",
+        "carlo_m",
+        "helder_m",
+        "mariana_m2",
+        "carolina_m2"
+      ]
+    }
+  },
+  {
+    "id": "odilia",
+    "data": {
+      "first name": "Odília",
+      "last name": "",
+      "gender": "F"
+    },
+    "rels": {
+      "spouses": [
+        "almerino"
+      ],
+      "children": [
+        "sandro_m",
+        "carlo_m",
+        "helder_m"
+      ]
+    }
+  },
+  {
+    "id": "sandro_m",
+    "data": {
+      "first name": "Sandro",
+      "last name": "Marques",
+      "gender": "M"
+    },
+    "rels": {
+      "parents": [
+        "almerino",
+        "odilia"
+      ],
+      "spouses": [
+        "sandro_wife"
+      ],
+      "children": [
+        "sandro_son",
+        "sandro_daughter"
+      ]
+    }
+  },
+  {
+    "id": "sandro_wife",
+    "data": {
+      "first name": "--?--",
+      "last name": "",
+      "gender": "F",
+      "notes": "Esposa de Sandro Marques; nome desconhecido."
+    },
+    "rels": {
+      "spouses": [
+        "sandro_m"
+      ],
+      "children": [
+        "sandro_son",
+        "sandro_daughter"
+      ]
+    }
+  },
+  {
+    "id": "sandro_son",
+    "data": {
+      "first name": "--?--",
+      "last name": "Marques",
+      "gender": "M",
+      "notes": "Filho de Sandro Marques; nome desconhecido."
+    },
+    "rels": {
+      "parents": [
+        "sandro_m",
+        "sandro_wife"
+      ]
+    }
+  },
+  {
+    "id": "sandro_daughter",
+    "data": {
+      "first name": "--?--",
+      "last name": "Marques",
+      "gender": "F",
+      "notes": "Filha de Sandro Marques; nome desconhecido."
+    },
+    "rels": {
+      "parents": [
+        "sandro_m",
+        "sandro_wife"
+      ]
+    }
+  },
+  {
+    "id": "carlo_m",
+    "data": {
+      "first name": "Carlo",
+      "last name": "Marques",
+      "gender": "M"
+    },
+    "rels": {
+      "parents": [
+        "almerino",
+        "odilia"
+      ],
+      "spouses": [
+        "carlo_wife"
+      ],
+      "children": [
+        "carlo_son",
+        "carlo_daughter"
+      ]
+    }
+  },
+  {
+    "id": "carlo_wife",
+    "data": {
+      "first name": "--?--",
+      "last name": "",
+      "gender": "F",
+      "notes": "Esposa de Carlo Marques; nome desconhecido."
+    },
+    "rels": {
+      "spouses": [
+        "carlo_m"
+      ],
+      "children": [
+        "carlo_son",
+        "carlo_daughter"
+      ]
+    }
+  },
+  {
+    "id": "carlo_son",
+    "data": {
+      "first name": "--?--",
+      "last name": "Marques",
+      "gender": "M",
+      "notes": "Filho de Carlo Marques; nome desconhecido."
+    },
+    "rels": {
+      "parents": [
+        "carlo_m",
+        "carlo_wife"
+      ]
+    }
+  },
+  {
+    "id": "carlo_daughter",
+    "data": {
+      "first name": "--?--",
+      "last name": "Marques",
+      "gender": "F",
+      "notes": "Filha de Carlo Marques; nome desconhecido."
+    },
+    "rels": {
+      "parents": [
+        "carlo_m",
+        "carlo_wife"
+      ]
+    }
+  },
+  {
+    "id": "helder_m",
+    "data": {
+      "first name": "Hélder",
+      "last name": "Marques",
+      "gender": "M"
+    },
+    "rels": {
+      "parents": [
+        "almerino",
+        "odilia"
+      ],
+      "spouses": [
+        "carolina_hm"
+      ],
+      "children": [
+        "helder_daughter"
+      ]
+    }
+  },
+  {
+    "id": "carolina_hm",
+    "data": {
+      "first name": "Carolina",
+      "last name": "",
+      "gender": "F"
+    },
+    "rels": {
+      "spouses": [
+        "helder_m"
+      ],
+      "children": [
+        "helder_daughter"
+      ]
+    }
+  },
+  {
+    "id": "helder_daughter",
+    "data": {
+      "first name": "--?--",
+      "last name": "Marques",
+      "gender": "F",
+      "notes": "Filha de Hélder Marques e Carolina; nome desconhecido."
+    },
+    "rels": {
+      "parents": [
+        "helder_m",
+        "carolina_hm"
+      ]
+    }
+  },
+  {
+    "id": "almerino_partner2",
+    "data": {
+      "first name": "--?--",
+      "last name": "",
+      "gender": "F",
+      "notes": "Segunda companheira de Almerino Rodrigues Marques; nome desconhecido."
+    },
+    "rels": {
+      "spouses": [
+        "almerino"
+      ],
+      "children": [
+        "mariana_m2",
+        "carolina_m2"
+      ]
+    }
+  },
+  {
+    "id": "mariana_m2",
+    "data": {
+      "first name": "Mariana",
+      "last name": "Marques",
+      "gender": "F"
+    },
+    "rels": {
+      "parents": [
+        "almerino",
+        "almerino_partner2"
+      ]
+    }
+  },
+  {
+    "id": "carolina_m2",
+    "data": {
+      "first name": "Carolina",
+      "last name": "Marques",
+      "gender": "F"
+    },
+    "rels": {
+      "parents": [
+        "almerino",
+        "almerino_partner2"
+      ]
+    }
+  },
+  {
+    "id": "zelia",
+    "data": {
+      "first name": "Zélia",
+      "last name": "Rodrigues Marques",
+      "gender": "F"
+    },
+    "rels": {
+      "parents": [
+        "jose_marques",
+        "maria_rodrigues_cro"
+      ],
+      "spouses": [
+        "celestino_r"
+      ],
+      "children": [
+        "reinaldo_r",
+        "michael_r",
+        "suraida_r",
+        "almerina_rc"
+      ]
+    }
+  },
+  {
+    "id": "celestino_r",
+    "data": {
+      "first name": "Celestino",
+      "last name": "Rodrigues",
+      "gender": "M"
+    },
+    "rels": {
+      "spouses": [
+        "zelia"
+      ],
+      "children": [
+        "reinaldo_r",
+        "michael_r",
+        "suraida_r",
+        "almerina_rc"
+      ]
+    }
+  },
+  {
+    "id": "reinaldo_r",
+    "data": {
+      "first name": "Reinaldo",
+      "last name": "Rodrigues",
+      "gender": "M",
+      "notes": "Foi viver para a Holanda."
+    },
+    "rels": {
+      "parents": [
+        "zelia",
+        "celestino_r"
+      ],
+      "spouses": [
+        "ferdinand_r"
+      ]
+    }
+  },
+  {
+    "id": "ferdinand_r",
+    "data": {
+      "first name": "Ferdinand",
+      "last name": "",
+      "gender": "M"
+    },
+    "rels": {
+      "spouses": [
+        "reinaldo_r"
+      ]
+    }
+  },
+  {
+    "id": "michael_r",
+    "data": {
+      "first name": "Michael",
+      "last name": "Rodrigues",
+      "gender": "M"
+    },
+    "rels": {
+      "parents": [
+        "zelia",
+        "celestino_r"
+      ]
+    }
+  },
+  {
+    "id": "suraida_r",
+    "data": {
+      "first name": "Suraida",
+      "last name": "Marques Rodrigues",
+      "gender": "F"
+    },
+    "rels": {
+      "parents": [
+        "zelia",
+        "celestino_r"
+      ],
+      "spouses": [
+        "suraida_husband"
+      ],
+      "children": [
+        "vitoria_sr",
+        "lorenzo_sr"
+      ]
+    }
+  },
+  {
+    "id": "suraida_husband",
+    "data": {
+      "first name": "--?--",
+      "last name": "",
+      "gender": "M",
+      "notes": "Brasileiro e do Curaçao; nome desconhecido."
+    },
+    "rels": {
+      "spouses": [
+        "suraida_r"
+      ],
+      "children": [
+        "vitoria_sr",
+        "lorenzo_sr"
+      ]
+    }
+  },
+  {
+    "id": "vitoria_sr",
+    "data": {
+      "first name": "Vitória",
+      "last name": "",
+      "gender": "F"
+    },
+    "rels": {
+      "parents": [
+        "suraida_r",
+        "suraida_husband"
+      ]
+    }
+  },
+  {
+    "id": "lorenzo_sr",
+    "data": {
+      "first name": "Lorenzo",
+      "last name": "",
+      "gender": "M"
+    },
+    "rels": {
+      "parents": [
+        "suraida_r",
+        "suraida_husband"
+      ]
+    }
+  },
+  {
+    "id": "almerina_rc",
+    "data": {
+      "first name": "Almerina",
+      "last name": "Rodrigues Costa",
+      "gender": "F"
+    },
+    "rels": {
+      "parents": [
+        "zelia",
+        "celestino_r"
+      ],
+      "spouses": [
+        "jose_costa"
+      ],
+      "children": [
+        "liz_ancelly"
+      ]
+    }
+  },
+  {
+    "id": "jose_costa",
+    "data": {
+      "first name": "José",
+      "last name": "Costa",
+      "gender": "M"
+    },
+    "rels": {
+      "spouses": [
+        "almerina_rc"
+      ],
+      "children": [
+        "liz_ancelly"
+      ]
+    }
+  },
+  {
+    "id": "liz_ancelly",
+    "data": {
+      "first name": "Liz-Ancelly",
+      "last name": "da Silva Costa",
+      "gender": "F",
+      "notes": "Estudou Economia na Holanda."
+    },
+    "rels": {
+      "parents": [
+        "almerina_rc",
+        "jose_costa"
+      ]
+    }
+  },
+  {
+    "id": "antonio_gomes_silva",
+    "data": {
+      "first name": "António",
+      "last name": "Gomes da Silva",
+      "gender": "M",
+      "job": "Proprietário",
+      "notes": "Pai de Joana das Mercês Marques, indicado no registo de nascimento do neto José (1913); casado com Joana da Encarnação. Do not merge with separate António Gomes + Joana da Encarnação marriage index (1804); this existing couple is linked to Joana das Mercês in the 1913 birth record, while the 1804 identity has a major generation-gap concern.",
+      "sources": "Nascimento do neto José: CRC Funchal, Liv. 4166 f. 441 (n.º 881/1913) — https://arquivo-abm.madeira.gov.pt/descriptions/2585401"
+    },
+    "rels": {
+      "spouses": [
+        "joana_encarnacao"
+      ],
+      "children": [
+        "joana_mercedes_marques"
+      ]
+    }
+  },
+  {
+    "id": "joana_encarnacao",
+    "data": {
+      "first name": "Joana",
+      "last name": "da Encarnação",
+      "gender": "F",
+      "notes": "Mãe de Joana das Mercês Marques, indicada no registo de nascimento do neto José (1913); casada com António Gomes da Silva. Do not merge with separate Joana da Encarnação in the secondary 1804 index; this existing node belongs to António Gomes da Silva and the 1913 Joana das Mercês record.",
+      "sources": "Nascimento do neto José: CRC Funchal, Liv. 4166 f. 441 (n.º 881/1913) — https://arquivo-abm.madeira.gov.pt/descriptions/2585401"
+    },
+    "rels": {
+      "spouses": [
+        "antonio_gomes_silva"
+      ],
+      "children": [
+        "joana_mercedes_marques"
+      ]
+    }
+  },
+  {
+    "id": "manuel_marques_senior",
+    "data": {
+      "first name": "Manuel",
+      "last name": "Marques",
+      "gender": "M",
+      "job": "Trabalhador",
+      "notes": "Avô paterno de José Marques, indicado no registo de nascimento deste (1913); casado com Joana de Jesus. Índice de casamento Geneall Plus / Nós Portugueses + AHM Índices Funchal; secundário, sem imagem primária anexada. Name variant Joana das Mercês vs Joana de Jesus must be reconciled against primary parish records.",
+      "sources": "Nascimento do neto José: CRC Funchal, Liv. 4166 f. 441 (n.º 881/1913) — https://arquivo-abm.madeira.gov.pt/descriptions/2585401; https://geneall.net/en/name/884969/manuel-marques/",
+      "married": "1875, Santo António, Funchal (índice secundário)"
+    },
+    "rels": {
+      "spouses": [
+        "joana_de_jesus_marques"
+      ],
+      "children": [
+        "manuel_marques_pai"
+      ]
+    }
+  },
+  {
+    "id": "joana_de_jesus_marques",
+    "data": {
+      "first name": "Joana",
+      "last name": "de Jesus",
+      "gender": "F",
+      "died": "Antes de Julho 1913",
+      "notes": "Avó paterna de José Marques, indicada no registo de nascimento deste (1913) como já falecida; casada com Manuel Marques. Índice de casamento Geneall Plus / Nós Portugueses + AHM Índices Funchal; secundário, sem imagem primária anexada. The tree uses Joana de Jesus for this existing node; report also reads Joana das Mercês. Do not normalize the name without the primary image.",
+      "sources": "Nascimento do neto José: CRC Funchal, Liv. 4166 f. 441 (n.º 881/1913) — https://arquivo-abm.madeira.gov.pt/descriptions/2585401; https://geneall.net/en/name/884969/manuel-marques/",
+      "married": "1875, Santo António, Funchal (índice secundário)"
+    },
+    "rels": {
+      "spouses": [
+        "manuel_marques_senior"
+      ],
+      "children": [
+        "manuel_marques_pai"
+      ]
+    }
+  },
+  {
+    "id": "manuel_marques_pai",
+    "data": {
+      "first name": "Manuel",
+      "last name": "Marques Júnior",
+      "gender": "M",
+      "born": "c. 1866",
+      "born place": "Santo António, Funchal",
+      "job": "Trabalhador",
+      "married": "16 Julho 1902, Santo António, Funchal",
+      "notes": "Pai de José Marques e de Maria (1903), João (1905), Joana (1907), António (1910) e Luís (1917) — registos de baptismo de 1903–1910 indicam Manuel Marques Júnior como pai (índice, imagem parcial). No registo de nascimento de José (1913) consta como trabalhador, com 47 anos, natural de Santo António. Casamento de 1902 com Joana de Jesus (índice parcial: f.8v, f.9 em falta). Pais: Manuel Marques senior + Joana de Jesus (do registo de nascimento de José, 1913).",
+      "sources": "Nascimento do filho José: CRC Funchal, Liv. 4166 f. 441 (n.º 881/1913) — https://arquivo-abm.madeira.gov.pt/descriptions/2585401; Casamento (índice parcial): Santo António, Liv. 6720-A f. 8v-9 — https://arquivo-abm.madeira.gov.pt/descriptions/400229",
+      "first_name": "Manuel",
+      "last_name": "Marques Júnior"
+    },
+    "rels": {
+      "spouses": [
+        "joana_mercedes_marques"
+      ],
+      "children": [
+        "jose_marques",
+        "antonio_marques",
+        "luis_marques",
+        "joao_marques",
+        "maria_marques",
+        "joaninha"
+      ],
+      "parents": [
+        "manuel_marques_senior",
+        "joana_de_jesus_marques"
+      ]
+    }
+  },
+  {
+    "id": "joana_mercedes_marques",
+    "data": {
+      "first name": "Joana das Mercês",
+      "last name": "Marques",
+      "gender": "F",
+      "born": "c. 1880",
+      "born place": "Santo António, Funchal",
+      "job": "Doméstica",
+      "married": "16 Julho 1902, Santo António, Funchal",
+      "notes": "Nome varia entre os registos: Joana de Jesus (casamento de 1902, índice parcial), Joana Gomes / Gomes da Silva (baptismos de 1903–1910, índice) e Joana das Mercês (nascimento de José, 1913, imagem). No nascimento de José (1913) consta como doméstica, com 33 anos, natural de Santo António. Pais: António Gomes da Silva + Joana da Encarnação (do registo de nascimento do neto José, 1913). Todos os filhos de 1903–1917 têm como pai Manuel Marques Júnior (registos de baptismo, índice).",
+      "sources": "Nascimento do filho José: CRC Funchal, Liv. 4166 f. 441 (n.º 881/1913) — https://arquivo-abm.madeira.gov.pt/descriptions/2585401; Casamento (índice parcial): Santo António, Liv. 6720-A f. 8v-9 — https://arquivo-abm.madeira.gov.pt/descriptions/400229",
+      "first_name": "Joana das Mercês",
+      "last_name": "Marques"
+    },
+    "rels": {
+      "spouses": [
+        "manuel_marques_pai"
+      ],
+      "children": [
+        "jose_marques",
+        "antonio_marques",
+        "luis_marques",
+        "joao_marques",
+        "maria_marques",
+        "joaninha"
+      ],
+      "parents": [
+        "antonio_gomes_silva",
+        "joana_encarnacao"
+      ]
+    }
+  },
+  {
+    "id": "antonio_marques",
+    "data": {
+      "first name": "António",
+      "last name": "Marques",
+      "gender": "M"
+    },
+    "rels": {
+      "parents": [
+        "joana_mercedes_marques",
+        "manuel_marques_pai"
+      ],
+      "spouses": [
+        "antonio_affair_partner",
+        "conceicao_am"
+      ],
+      "children": [
+        "fatima_am",
+        "antonio_am2",
+        "elisabete_am",
+        "olina_am"
+      ]
+    }
+  },
+  {
+    "id": "antonio_affair_partner",
+    "data": {
+      "first name": "--?--",
+      "last name": "",
+      "gender": "F",
+      "notes": "Teve um caso (não casamento) com António Marques; nome desconhecido."
+    },
+    "rels": {
+      "spouses": [
+        "antonio_marques"
+      ],
+      "children": [
+        "fatima_am"
+      ]
+    }
+  },
+  {
+    "id": "fatima_am",
+    "data": {
+      "first name": "Fátima",
+      "last name": "Marques",
+      "gender": "F"
+    },
+    "rels": {
+      "parents": [
+        "antonio_marques",
+        "antonio_affair_partner"
+      ]
+    }
+  },
+  {
+    "id": "conceicao_am",
+    "data": {
+      "first name": "Conceição",
+      "last name": "",
+      "gender": "F"
+    },
+    "rels": {
+      "spouses": [
+        "antonio_marques"
+      ],
+      "children": [
+        "antonio_am2",
+        "elisabete_am",
+        "olina_am"
+      ]
+    }
+  },
+  {
+    "id": "antonio_am2",
+    "data": {
+      "first name": "António",
+      "last name": "Marques",
+      "gender": "M"
+    },
+    "rels": {
+      "parents": [
+        "antonio_marques",
+        "conceicao_am"
+      ]
+    }
+  },
+  {
+    "id": "elisabete_am",
+    "data": {
+      "first name": "Elisabete",
+      "last name": "Marques",
+      "gender": "F"
+    },
+    "rels": {
+      "parents": [
+        "antonio_marques",
+        "conceicao_am"
+      ]
+    }
+  },
+  {
+    "id": "olina_am",
+    "data": {
+      "first name": "Olina",
+      "last name": "Marques",
+      "gender": "F"
+    },
+    "rels": {
+      "parents": [
+        "antonio_marques",
+        "conceicao_am"
+      ],
+      "spouses": [
+        "jose_olina"
+      ],
+      "children": [
+        "rubina_olina"
+      ]
+    }
+  },
+  {
+    "id": "jose_olina",
+    "data": {
+      "first name": "José",
+      "last name": "",
+      "gender": "M"
+    },
+    "rels": {
+      "spouses": [
+        "olina_am"
+      ],
+      "children": [
+        "rubina_olina"
+      ]
+    }
+  },
+  {
+    "id": "rubina_olina",
+    "data": {
+      "first name": "Rubina",
+      "last name": "",
+      "gender": "F"
+    },
+    "rels": {
+      "parents": [
+        "olina_am",
+        "jose_olina"
+      ],
+      "spouses": [
+        "rubina_husband"
+      ],
+      "children": [
+        "francisco_rubina"
+      ]
+    }
+  },
+  {
+    "id": "rubina_husband",
+    "data": {
+      "first name": "--?--",
+      "last name": "",
+      "gender": "M",
+      "notes": "Marido de Rubina; já falecido; nome desconhecido."
+    },
+    "rels": {
+      "spouses": [
+        "rubina_olina"
+      ],
+      "children": [
+        "francisco_rubina"
+      ]
+    }
+  },
+  {
+    "id": "francisco_rubina",
+    "data": {
+      "first name": "Francisco",
+      "last name": "",
+      "gender": "M"
+    },
+    "rels": {
+      "parents": [
+        "rubina_olina",
+        "rubina_husband"
+      ]
+    }
+  },
+  {
+    "id": "luis_marques",
+    "data": {
+      "first name": "Luís",
+      "last name": "Marques",
+      "gender": "M"
+    },
+    "rels": {
+      "parents": [
+        "joana_mercedes_marques",
+        "manuel_marques_pai"
+      ]
+    }
+  },
+  {
+    "id": "joao_marques",
+    "data": {
+      "first name": "João",
+      "last name": "Marques",
+      "gender": "M",
+      "notes": "Referido como \"João de cima\"."
+    },
+    "rels": {
+      "parents": [
+        "joana_mercedes_marques",
+        "manuel_marques_pai"
+      ],
+      "spouses": [
+        "joao_marques_wife"
+      ],
+      "children": [
+        "lucia_jm",
+        "bernardete_jm",
+        "samuel_jm"
+      ]
+    }
+  },
+  {
+    "id": "joao_marques_wife",
+    "data": {
+      "first name": "--?--",
+      "last name": "",
+      "gender": "F",
+      "notes": "Esposa de João Marques; nome desconhecido."
+    },
+    "rels": {
+      "spouses": [
+        "joao_marques"
+      ],
+      "children": [
+        "lucia_jm",
+        "bernardete_jm",
+        "samuel_jm"
+      ]
+    }
+  },
+  {
+    "id": "lucia_jm",
+    "data": {
+      "first name": "Lúcia",
+      "last name": "Marques",
+      "gender": "F"
+    },
+    "rels": {
+      "parents": [
+        "joao_marques",
+        "joao_marques_wife"
+      ]
+    }
+  },
+  {
+    "id": "bernardete_jm",
+    "data": {
+      "first name": "Bernardete",
+      "last name": "Marques",
+      "gender": "F"
+    },
+    "rels": {
+      "parents": [
+        "joao_marques",
+        "joao_marques_wife"
+      ]
+    }
+  },
+  {
+    "id": "samuel_jm",
+    "data": {
+      "first name": "Samuel",
+      "last name": "Marques",
+      "gender": "--?--",
+      "notes": "Fonte refere-se a estes três como \"filhas\" de João Marques, mas o nome Samuel sugere possível inconsistência na fonte."
+    },
+    "rels": {
+      "parents": [
+        "joao_marques",
+        "joao_marques_wife"
+      ]
+    }
+  },
+  {
+    "id": "maria_marques",
+    "data": {
+      "first name": "Maria",
+      "last name": "Marques",
+      "gender": "F"
+    },
+    "rels": {
+      "parents": [
+        "joana_mercedes_marques",
+        "manuel_marques_pai"
+      ]
+    }
+  },
+  {
+    "id": "joaninha",
+    "data": {
+      "first name": "Joana",
+      "last name": "Marques",
+      "gender": "F",
+      "notes": "Conhecida como \"Joaninha\"."
+    },
+    "rels": {
+      "parents": [
+        "joana_mercedes_marques",
+        "manuel_marques_pai"
+      ],
+      "spouses": [
+        "joaninha_partner"
+      ],
+      "children": [
+        "leonel"
+      ]
+    }
+  },
+  {
+    "id": "joaninha_partner",
+    "data": {
+      "first name": "--?--",
+      "last name": "",
+      "gender": "M",
+      "notes": "Companheiro de Joaninha; nome desconhecido."
+    },
+    "rels": {
+      "spouses": [
+        "joaninha"
+      ],
+      "children": [
+        "leonel"
+      ]
+    }
+  },
+  {
+    "id": "leonel",
+    "data": {
+      "first name": "Leonel",
+      "last name": "",
+      "gender": "M"
+    },
+    "rels": {
+      "parents": [
+        "joaninha",
+        "joaninha_partner"
+      ]
+    }
+  },
+  {
+    "id": "herminio",
+    "data": {
+      "first name": "Herminio",
+      "last name": "de Sousa Almeida",
+      "gender": "M",
+      "notes": "Nascido na Sobrosa (lugar da Paróquia de Espinho, concelho de Mortágua, distrito de Viseu) ou Mortágua — pensamento familiar, não confirmado. Residência actual: São Bernardo, Aveiro. Casamento em Mortágua (pensado). Pais Amador + Isabela — informação familiar não confirmada. 0 registos indexados em FamilySearch/Geneall/MyHeritage."
+    },
+    "rels": {
+      "spouses": [
+        "clarinda"
+      ],
+      "children": [
+        "rui",
+        "luis_miguel"
+      ],
+      "parents": [
+        "amador_almeida",
+        "isabela_almeida"
+      ]
+    }
+  },
+  {
+    "id": "clarinda",
+    "data": {
+      "first name": "Clarinda",
+      "last name": "Dos Santos Almeida",
+      "gender": "F",
+      "notes": "De Mortágua; casamento em Mortágua (pensado); residência actual São Bernardo, Aveiro. Pais Benjamim + Irene — informação familiar não confirmada. 0 registos indexados."
+    },
+    "rels": {
+      "spouses": [
+        "herminio"
+      ],
+      "children": [
+        "rui",
+        "luis_miguel"
+      ],
+      "parents": [
+        "benjamim_santos",
+        "irene_santos"
+      ]
+    }
+  },
+  {
+    "id": "luis_miguel",
+    "data": {
+      "first name": "Luís Miguel",
+      "last name": "dos Santos Almeida",
+      "gender": "M"
+    },
+    "rels": {
+      "parents": [
+        "herminio",
+        "clarinda"
+      ],
+      "spouses": [
+        "beatriz_lm"
+      ],
+      "children": [
+        "matias_almeida",
+        "laura_almeida"
+      ]
+    }
+  },
+  {
+    "id": "beatriz_lm",
+    "data": {
+      "first name": "Beatriz",
+      "last name": "",
+      "gender": "F"
+    },
+    "rels": {
+      "spouses": [
+        "luis_miguel"
+      ],
+      "children": [
+        "matias_almeida",
+        "laura_almeida"
+      ]
+    }
+  },
+  {
+    "id": "matias_almeida",
+    "data": {
+      "first name": "Matias",
+      "last name": "Almeida",
+      "gender": "M"
+    },
+    "rels": {
+      "parents": [
+        "luis_miguel",
+        "beatriz_lm"
+      ]
+    }
+  },
+  {
+    "id": "laura_almeida",
+    "data": {
+      "first name": "Laura",
+      "last name": "Almeida",
+      "gender": "F"
+    },
+    "rels": {
+      "parents": [
+        "luis_miguel",
+        "beatriz_lm"
+      ]
+    }
+  },
+  {
+    "id": "benjamim_santos",
+    "data": {
+      "first name": "Benjamim",
+      "last name": "dos Santos",
+      "gender": "M",
+      "notes": "Pai de Clarinda — informação familiar não confirmada; 0 registos indexados."
+    },
+    "rels": {
+      "spouses": [
+        "irene_santos"
+      ],
+      "children": [
+        "clarinda",
+        "vitalina",
+        "elisabete_santos",
+        "marios_santos"
+      ]
+    }
+  },
+  {
+    "id": "irene_santos",
+    "data": {
+      "first name": "Irene",
+      "last name": "dos Santos",
+      "gender": "F",
+      "notes": "Mãe de Clarinda, esposa de Benjamim — informação familiar não confirmada; 0 registos indexados."
+    },
+    "rels": {
+      "spouses": [
+        "benjamim_santos"
+      ],
+      "children": [
+        "clarinda",
+        "vitalina",
+        "elisabete_santos",
+        "marios_santos"
+      ]
+    }
+  },
+  {
+    "id": "vitalina",
+    "data": {
+      "first name": "Vitalina",
+      "last name": "dos Santos Fernandes",
+      "gender": "F"
+    },
+    "rels": {
+      "parents": [
+        "benjamim_santos",
+        "irene_santos"
+      ],
+      "spouses": [
+        "martinho_fernandes"
+      ],
+      "children": [
+        "carlos_fernandes",
+        "marco_fernandes"
+      ]
+    }
+  },
+  {
+    "id": "martinho_fernandes",
+    "data": {
+      "first name": "Martinho",
+      "last name": "Fernandes",
+      "gender": "M"
+    },
+    "rels": {
+      "spouses": [
+        "vitalina"
+      ],
+      "children": [
+        "carlos_fernandes",
+        "marco_fernandes"
+      ]
+    }
+  },
+  {
+    "id": "carlos_fernandes",
+    "data": {
+      "first name": "Carlos",
+      "last name": "Fernandes",
+      "gender": "M"
+    },
+    "rels": {
+      "parents": [
+        "vitalina",
+        "martinho_fernandes"
+      ],
+      "spouses": [
+        "rita_fernandes"
+      ],
+      "children": [
+        "goncalo_fernandes",
+        "catarina_fernandes"
+      ]
+    }
+  },
+  {
+    "id": "rita_fernandes",
+    "data": {
+      "first name": "Rita",
+      "last name": "",
+      "gender": "F"
+    },
+    "rels": {
+      "spouses": [
+        "carlos_fernandes"
+      ],
+      "children": [
+        "goncalo_fernandes",
+        "catarina_fernandes"
+      ]
+    }
+  },
+  {
+    "id": "goncalo_fernandes",
+    "data": {
+      "first name": "Gonçalo",
+      "last name": "Fernandes",
+      "gender": "M"
+    },
+    "rels": {
+      "parents": [
+        "carlos_fernandes",
+        "rita_fernandes"
+      ]
+    }
+  },
+  {
+    "id": "catarina_fernandes",
+    "data": {
+      "first name": "Catarina",
+      "last name": "Fernandes",
+      "gender": "F"
+    },
+    "rels": {
+      "parents": [
+        "carlos_fernandes",
+        "rita_fernandes"
+      ]
+    }
+  },
+  {
+    "id": "marco_fernandes",
+    "data": {
+      "first name": "Marco",
+      "last name": "Fernandes",
+      "gender": "M"
+    },
+    "rels": {
+      "parents": [
+        "vitalina",
+        "martinho_fernandes"
+      ],
+      "spouses": [
+        "joana_fernandes"
+      ],
+      "children": [
+        "marco_child1",
+        "marco_child2"
+      ]
+    }
+  },
+  {
+    "id": "joana_fernandes",
+    "data": {
+      "first name": "Joana",
+      "last name": "",
+      "gender": "F"
+    },
+    "rels": {
+      "spouses": [
+        "marco_fernandes"
+      ],
+      "children": [
+        "marco_child1",
+        "marco_child2"
+      ]
+    }
+  },
+  {
+    "id": "marco_child1",
+    "data": {
+      "first name": "--?--",
+      "last name": "Fernandes",
+      "gender": "--?--",
+      "notes": "Filho de Marco Fernandes e Joana; nome desconhecido."
+    },
+    "rels": {
+      "parents": [
+        "marco_fernandes",
+        "joana_fernandes"
+      ]
+    }
+  },
+  {
+    "id": "marco_child2",
+    "data": {
+      "first name": "--?--",
+      "last name": "Fernandes",
+      "gender": "--?--",
+      "notes": "Filho de Marco Fernandes e Joana; nome desconhecido."
+    },
+    "rels": {
+      "parents": [
+        "marco_fernandes",
+        "joana_fernandes"
+      ]
+    }
+  },
+  {
+    "id": "elisabete_santos",
+    "data": {
+      "first name": "Elisabete",
+      "last name": "dos Santos",
+      "gender": "F"
+    },
+    "rels": {
+      "parents": [
+        "benjamim_santos",
+        "irene_santos"
+      ],
+      "spouses": [
+        "silverio"
+      ],
+      "children": [
+        "pedro_es",
+        "sonia_santos"
+      ]
+    }
+  },
+  {
+    "id": "silverio",
+    "data": {
+      "first name": "Silvério",
+      "last name": "",
+      "gender": "M"
+    },
+    "rels": {
+      "spouses": [
+        "elisabete_santos"
+      ],
+      "children": [
+        "pedro_es",
+        "sonia_santos"
+      ]
+    }
+  },
+  {
+    "id": "pedro_es",
+    "data": {
+      "first name": "Pedro",
+      "last name": "",
+      "gender": "M"
+    },
+    "rels": {
+      "parents": [
+        "elisabete_santos",
+        "silverio"
+      ]
+    }
+  },
+  {
+    "id": "sonia_santos",
+    "data": {
+      "first name": "Sónia",
+      "last name": "",
+      "gender": "F"
+    },
+    "rels": {
+      "parents": [
+        "elisabete_santos",
+        "silverio"
+      ],
+      "spouses": [
+        "sonia_husband"
+      ],
+      "children": [
+        "sonia_child1",
+        "sonia_child2"
+      ]
+    }
+  },
+  {
+    "id": "sonia_husband",
+    "data": {
+      "first name": "--?--",
+      "last name": "",
+      "gender": "M",
+      "notes": "Marido de Sónia; nome desconhecido."
+    },
+    "rels": {
+      "spouses": [
+        "sonia_santos"
+      ],
+      "children": [
+        "sonia_child1",
+        "sonia_child2"
+      ]
+    }
+  },
+  {
+    "id": "sonia_child1",
+    "data": {
+      "first name": "--?--",
+      "last name": "",
+      "gender": "--?--",
+      "notes": "Filho de Sónia; nome desconhecido."
+    },
+    "rels": {
+      "parents": [
+        "sonia_santos",
+        "sonia_husband"
+      ]
+    }
+  },
+  {
+    "id": "sonia_child2",
+    "data": {
+      "first name": "--?--",
+      "last name": "",
+      "gender": "--?--",
+      "notes": "Filho de Sónia; nome desconhecido."
+    },
+    "rels": {
+      "parents": [
+        "sonia_santos",
+        "sonia_husband"
+      ]
+    }
+  },
+  {
+    "id": "marios_santos",
+    "data": {
+      "first name": "Marios",
+      "last name": "dos Santos",
+      "gender": "M"
+    },
+    "rels": {
+      "parents": [
+        "benjamim_santos",
+        "irene_santos"
+      ],
+      "spouses": [
+        "clara_marios"
+      ],
+      "children": [
+        "rute_santos",
+        "claudia_santos"
+      ]
+    }
+  },
+  {
+    "id": "clara_marios",
+    "data": {
+      "first name": "Clara",
+      "last name": "",
+      "gender": "F"
+    },
+    "rels": {
+      "spouses": [
+        "marios_santos"
+      ],
+      "children": [
+        "rute_santos",
+        "claudia_santos"
+      ]
+    }
+  },
+  {
+    "id": "rute_santos",
+    "data": {
+      "first name": "Rute",
+      "last name": "",
+      "gender": "F"
+    },
+    "rels": {
+      "parents": [
+        "marios_santos",
+        "clara_marios"
+      ],
+      "spouses": [
+        "antonio_rute"
+      ],
+      "children": [
+        "andre_rute"
+      ]
+    }
+  },
+  {
+    "id": "antonio_rute",
+    "data": {
+      "first name": "António",
+      "last name": "",
+      "gender": "M",
+      "notes": "Nome incerto no original (com ponto de interrogação)."
+    },
+    "rels": {
+      "spouses": [
+        "rute_santos"
+      ],
+      "children": [
+        "andre_rute"
+      ]
+    }
+  },
+  {
+    "id": "andre_rute",
+    "data": {
+      "first name": "André",
+      "last name": "",
+      "gender": "M"
+    },
+    "rels": {
+      "parents": [
+        "rute_santos",
+        "antonio_rute"
+      ]
+    }
+  },
+  {
+    "id": "claudia_santos",
+    "data": {
+      "first name": "Claudia",
+      "last name": "dos Santos",
+      "gender": "F"
+    },
+    "rels": {
+      "parents": [
+        "marios_santos",
+        "clara_marios"
+      ]
+    }
+  },
+  {
+    "id": "antonio_amador_almeida",
+    "data": {
+      "first name": "António Amador",
+      "last name": "de Almeida",
+      "gender": "M"
+    },
+    "rels": {
+      "parents": [
+        "amador_almeida",
+        "isabela_almeida"
+      ],
+      "spouses": [
+        "teresa_aa"
+      ],
+      "children": [
+        "sofia_almeida",
+        "carla_almeida",
+        "nuno_goncalo_almeida"
+      ]
+    }
+  },
+  {
+    "id": "teresa_aa",
+    "data": {
+      "first name": "Teresa",
+      "last name": "",
+      "gender": "F"
+    },
+    "rels": {
+      "spouses": [
+        "antonio_amador_almeida"
+      ],
+      "children": [
+        "sofia_almeida",
+        "carla_almeida",
+        "nuno_goncalo_almeida"
+      ]
+    }
+  },
+  {
+    "id": "sofia_almeida",
+    "data": {
+      "first name": "Sofia",
+      "last name": "de Almeida",
+      "gender": "F"
+    },
+    "rels": {
+      "parents": [
+        "antonio_amador_almeida",
+        "teresa_aa"
+      ],
+      "spouses": [
+        "francisco_sofia"
+      ],
+      "children": [
+        "mafalda_sf",
+        "marta_sf",
+        "tomas_sf"
+      ]
+    }
+  },
+  {
+    "id": "francisco_sofia",
+    "data": {
+      "first name": "Francisco",
+      "last name": "",
+      "gender": "M"
+    },
+    "rels": {
+      "spouses": [
+        "sofia_almeida"
+      ],
+      "children": [
+        "mafalda_sf",
+        "marta_sf",
+        "tomas_sf"
+      ]
+    }
+  },
+  {
+    "id": "mafalda_sf",
+    "data": {
+      "first name": "Mafalda",
+      "last name": "",
+      "gender": "F"
+    },
+    "rels": {
+      "parents": [
+        "sofia_almeida",
+        "francisco_sofia"
+      ]
+    }
+  },
+  {
+    "id": "marta_sf",
+    "data": {
+      "first name": "Marta",
+      "last name": "",
+      "gender": "F"
+    },
+    "rels": {
+      "parents": [
+        "sofia_almeida",
+        "francisco_sofia"
+      ]
+    }
+  },
+  {
+    "id": "tomas_sf",
+    "data": {
+      "first name": "Tomás",
+      "last name": "",
+      "gender": "M"
+    },
+    "rels": {
+      "parents": [
+        "sofia_almeida",
+        "francisco_sofia"
+      ]
+    }
+  },
+  {
+    "id": "carla_almeida",
+    "data": {
+      "first name": "Carla",
+      "last name": "",
+      "gender": "F"
+    },
+    "rels": {
+      "parents": [
+        "antonio_amador_almeida",
+        "teresa_aa"
+      ],
+      "spouses": [
+        "carla_husband"
+      ],
+      "children": [
+        "sofia_carla",
+        "carla_daughter2"
+      ]
+    }
+  },
+  {
+    "id": "carla_husband",
+    "data": {
+      "first name": "--?--",
+      "last name": "",
+      "gender": "M",
+      "notes": "Marido de Carla; nome desconhecido."
+    },
+    "rels": {
+      "spouses": [
+        "carla_almeida"
+      ],
+      "children": [
+        "sofia_carla",
+        "carla_daughter2"
+      ]
+    }
+  },
+  {
+    "id": "sofia_carla",
+    "data": {
+      "first name": "Sofia",
+      "last name": "",
+      "gender": "F"
+    },
+    "rels": {
+      "parents": [
+        "carla_almeida",
+        "carla_husband"
+      ]
+    }
+  },
+  {
+    "id": "carla_daughter2",
+    "data": {
+      "first name": "--?--",
+      "last name": "",
+      "gender": "F",
+      "notes": "Segunda filha de Carla; nome desconhecido."
+    },
+    "rels": {
+      "parents": [
+        "carla_almeida",
+        "carla_husband"
+      ]
+    }
+  },
+  {
+    "id": "nuno_goncalo_almeida",
+    "data": {
+      "first name": "Nuno Gonçalo",
+      "last name": "de Almeida",
+      "gender": "M"
+    },
+    "rels": {
+      "parents": [
+        "antonio_amador_almeida",
+        "teresa_aa"
+      ],
+      "spouses": [
+        "claudia_ng"
+      ],
+      "children": [
+        "henrique_ng",
+        "ng_daughter"
+      ]
+    }
+  },
+  {
+    "id": "claudia_ng",
+    "data": {
+      "first name": "Claudia",
+      "last name": "",
+      "gender": "F"
+    },
+    "rels": {
+      "spouses": [
+        "nuno_goncalo_almeida"
+      ],
+      "children": [
+        "henrique_ng",
+        "ng_daughter"
+      ]
+    }
+  },
+  {
+    "id": "henrique_ng",
+    "data": {
+      "first name": "Henrique",
+      "last name": "",
+      "gender": "M"
+    },
+    "rels": {
+      "parents": [
+        "nuno_goncalo_almeida",
+        "claudia_ng"
+      ]
+    }
+  },
+  {
+    "id": "ng_daughter",
+    "data": {
+      "first name": "--?--",
+      "last name": "",
+      "gender": "F",
+      "notes": "Filha de Nuno Gonçalo de Almeida e Claudia; nome desconhecido."
+    },
+    "rels": {
+      "parents": [
+        "nuno_goncalo_almeida",
+        "claudia_ng"
+      ]
+    }
+  },
+  {
+    "id": "jose_sousa_almeida",
+    "data": {
+      "first name": "José",
+      "last name": "Sousa Almeida",
+      "gender": "M"
+    },
+    "rels": {
+      "parents": [
+        "amador_almeida",
+        "isabela_almeida"
+      ],
+      "spouses": [
+        "carmina_jsa"
+      ],
+      "children": [
+        "graca_almeida",
+        "cristina_almeida"
+      ]
+    }
+  },
+  {
+    "id": "carmina_jsa",
+    "data": {
+      "first name": "Carmina",
+      "last name": "",
+      "gender": "F"
+    },
+    "rels": {
+      "spouses": [
+        "jose_sousa_almeida"
+      ],
+      "children": [
+        "graca_almeida",
+        "cristina_almeida"
+      ]
+    }
+  },
+  {
+    "id": "graca_almeida",
+    "data": {
+      "first name": "Graça",
+      "last name": "de Almeida",
+      "gender": "F",
+      "notes": "Emigrada no Luxemburgo. Divorciou-se do primeiro marido e casou-se de novo."
+    },
+    "rels": {
+      "parents": [
+        "jose_sousa_almeida",
+        "carmina_jsa"
+      ],
+      "spouses": [
+        "graca_husband1",
+        "graca_husband2"
+      ],
+      "children": [
+        "tania_almeida2"
+      ]
+    }
+  },
+  {
+    "id": "graca_husband1",
+    "data": {
+      "first name": "--?--",
+      "last name": "",
+      "gender": "M",
+      "notes": "Primeiro marido de Graça de Almeida; nome desconhecido."
+    },
+    "rels": {
+      "spouses": [
+        "graca_almeida"
+      ],
+      "children": [
+        "tania_almeida2"
+      ]
+    }
+  },
+  {
+    "id": "tania_almeida2",
+    "data": {
+      "first name": "Tânia",
+      "last name": "Almeida",
+      "gender": "F"
+    },
+    "rels": {
+      "parents": [
+        "graca_almeida",
+        "graca_husband1"
+      ]
+    }
+  },
+  {
+    "id": "graca_husband2",
+    "data": {
+      "first name": "--?--",
+      "last name": "",
+      "gender": "M",
+      "notes": "Segundo marido de Graça de Almeida; nome desconhecido."
+    },
+    "rels": {
+      "spouses": [
+        "graca_almeida"
+      ]
+    }
+  },
+  {
+    "id": "cristina_almeida",
+    "data": {
+      "first name": "Cristina",
+      "last name": "Almeida",
+      "gender": "F",
+      "notes": "Emigrada na Suíça."
+    },
+    "rels": {
+      "parents": [
+        "jose_sousa_almeida",
+        "carmina_jsa"
+      ]
+    }
+  },
+  {
+    "id": "amador_almeida",
+    "data": {
+      "first name": "Amador",
+      "last name": "de Almeida",
+      "gender": "M",
+      "notes": "Pai de Hermínio — informação familiar não confirmada; 0 registos indexados."
+    },
+    "rels": {
+      "spouses": [
+        "isabela_almeida"
+      ],
+      "children": [
+        "herminio",
+        "antonio_amador_almeida",
+        "jose_sousa_almeida",
+        "herminio_sibling_unknown"
+      ]
+    }
+  },
+  {
+    "id": "isabela_almeida",
+    "data": {
+      "first name": "Isabela",
+      "last name": "",
+      "gender": "F",
+      "notes": "Mãe de Hermínio, esposa de Amador — informação familiar não confirmada; 0 registos indexados."
+    },
+    "rels": {
+      "spouses": [
+        "amador_almeida"
+      ],
+      "children": [
+        "herminio",
+        "antonio_amador_almeida",
+        "jose_sousa_almeida",
+        "herminio_sibling_unknown"
+      ]
+    }
+  },
+  {
+    "id": "herminio_sibling_unknown",
+    "data": {
+      "first name": "--?--",
+      "last name": "de Almeida",
+      "gender": "--?--",
+      "notes": "Terceiro irmão de Herminio de Sousa Almeida; nome desconhecido."
+    },
+    "rels": {
+      "parents": [
+        "amador_almeida",
+        "isabela_almeida"
+      ]
+    }
+  },
+  {
+    "id": "joao_gomes_da_silva",
+    "data": {
+      "first name": "João",
+      "last name": "Gomes da Silva",
+      "gender": "M",
+      "born": "11 Agosto 1893",
+      "died": "c. 1947",
+      "notes": "Nascido 11 de Agosto de 1893, baptizado 24 de Agosto de 1893, Santo António. Pais: José Gomes da Silva + Maria de Jesus da Silva (confirmado por imagem, FamilySearch). Avós paternos: Manoel Gomes da Silva + Maria da Silva. Avós maternos: José Gomes Camacho + Maria de Jesus Camacho. Pai de Martinho Gomes da Silva (n. c. 1935). Registo de óbito: índice ABM diz 1947 mas a imagem está em falta/desajustada — usar imagem do FamilySearch. O registo de casamento de Martinho (1960) indica como pais João Gomes da Silva + Maria de Jesus da Silva, ambos já falecidos.",
+      "sources": "Baptismo: FamilySearch, Madeira Catholic Church Records 1044-1990 — https://www.familysearch.org/ark:/61903/1:1:6NG8-VNDD?lang=en; Imagem: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSF3-KNKB?view=index&personArk=%2Fark%3A%2F61903%2F1%3A1%3A6NG8-VNDD&action=view&cc=4426199&lang=en",
+      "born place": "Santo António, Funchal",
+      "died place": "incerto"
+    },
+    "rels": {
+      "parents": [
+        "jose_silva_pai",
+        "maria_mae_martinho"
+      ],
+      "spouses": [
+        "maria_de_jesus_da_silva_wife"
+      ],
+      "children": [
+        "martinho"
+      ]
+    }
+  },
+  {
+    "id": "maria_de_jesus_da_silva_wife",
+    "data": {
+      "first name": "Maria",
+      "last name": "de Jesus da Silva",
+      "gender": "F",
+      "born": "incerto",
+      "notes": "Mulher de João Gomes da Silva (b. 1893) e mãe de Martinho Gomes da Silva, conforme registo de casamento de 1960. Não confundir com a sogra, também chamada Maria de Jesus da Silva (esposa de José Gomes da Silva, avó de Martinho). Filiação e dados próprios não confirmados."
+    },
+    "rels": {
+      "spouses": [
+        "joao_gomes_da_silva"
+      ],
+      "children": [
+        "martinho"
+      ]
+    }
+  },
+  {
+    "id": "manuel_gomes_camacho",
+    "data": {
+      "first name": "Manuel",
+      "last name": "Gomes Camacho",
+      "gender": "M",
+      "notes": "Avô materno de João Gomes da Silva (b. 1893) pela linha da avó Maria de Jesus Camacho. Ligação à família Cró a confirmar. Índice de casamento Geneall Plus / Nós Portugueses + AHM Índices Funchal; secundário, sem imagem primária anexada. Variante “Ana Rosa” noutros leads secundários; não resolver sem livro paroquial.",
+      "married": "1839, Santo António, Funchal (índice secundário)",
+      "sources": "https://geneall.net/en/name/882725/manuel-gomes-camacho/"
+    },
+    "rels": {
+      "spouses": [
+        "anna_de_jesus"
+      ],
+      "children": [
+        "maria_de_jesus_camacho",
+        "manuel_rodrigues_cro_senior"
+      ]
+    }
+  },
+  {
+    "id": "anna_de_jesus",
+    "data": {
+      "first name": "Anna",
+      "last name": "de Jesus",
+      "gender": "F",
+      "notes": "Mulher de Manuel Gomes Camacho. Ligação à família Cró a confirmar. Índice de casamento Geneall Plus / Nós Portugueses + AHM Índices Funchal; secundário, sem imagem primária anexada. Grafia Ana/Ana Rosa em conflito secundário; manter a identificação da pessoa dependente da fonte primária.",
+      "married": "1839, Santo António, Funchal (índice secundário)",
+      "sources": "https://geneall.net/en/name/882725/manuel-gomes-camacho/"
+    },
+    "rels": {
+      "spouses": [
+        "manuel_gomes_camacho"
+      ],
+      "children": [
+        "maria_de_jesus_camacho",
+        "manuel_rodrigues_cro_senior"
+      ]
+    }
+  },
+  {
+    "id": "maria_de_jesus_camacho",
+    "data": {
+      "first name": "Maria",
+      "last name": "de Jesus",
+      "gender": "F",
+      "notes": "Avó materna de João Gomes da Silva (b. 1893). Filha de Manuel Gomes Camacho + Anna de Jesus, casada com José Gomes Camacho. Não confundir com Maria de Jesus da Silva (nora, esposa de José Gomes da Silva). Geneall Plus secondary index reports José Gomes Camacho + Maria de Jesus marriages in 1837 and 1865 (two generations / conflicting attribution); do not choose a year or merge same-name generations without the parish scan."
+    },
+    "rels": {
+      "parents": [
+        "manuel_gomes_camacho",
+        "anna_de_jesus"
+      ],
+      "spouses": [
+        "jose_gomes_camacho"
+      ],
+      "children": [
+        "maria_mae_martinho"
+      ]
+    }
+  },
+  {
+    "id": "jose_gomes_camacho",
+    "data": {
+      "first name": "José",
+      "last name": "Gomes Camacho",
+      "gender": "M",
+      "notes": "Avô materno de João Gomes da Silva (b. 1893). Casado com Maria de Jesus Camacho. Geneall Plus secondary index reports José Gomes Camacho + Maria de Jesus marriages in 1837 and 1865 (two generations / conflicting attribution); do not choose a year or merge same-name generations without the parish scan.",
+      "sources": "Geneall Plus (index-only secondary): possible 1837 / 1865 marriage entries; attribution unresolved."
+    },
+    "rels": {
+      "spouses": [
+        "maria_de_jesus_camacho"
+      ],
+      "children": [
+        "maria_mae_martinho"
+      ]
+    }
+  },
+  {
+    "id": "manoel_gomes_da_silva",
+    "data": {
+      "first name": "Manoel",
+      "last name": "Gomes da Silva",
+      "gender": "M",
+      "notes": "Avô paterno de João Gomes da Silva (b. 1893). Casado com Maria da Silva. Índice de casamento Geneall Plus / Nós Portugueses + AHM Índices Funchal; secundário, sem imagem primária anexada. Keep separate from MyHeritage same-name Manuel Gomes da Silva (1815–1880), spouse Maria de Jesus.",
+      "married": "1844, Santo António, Funchal (índice secundário)",
+      "sources": "https://geneall.net/en/name/882987/manuel-gomes-da-silva/"
+    },
+    "rels": {
+      "spouses": [
+        "maria_da_silva"
+      ],
+      "children": [
+        "jose_silva_pai"
+      ]
+    }
+  },
+  {
+    "id": "maria_da_silva",
+    "data": {
+      "first name": "Maria",
+      "last name": "da Silva",
+      "gender": "F",
+      "notes": "Avó paterna de João Gomes da Silva (b. 1893). Casada com Manoel Gomes da Silva. Índice de casamento Geneall Plus / Nós Portugueses + AHM Índices Funchal; secundário, sem imagem primária anexada. MyHeritage has a conflicting same-name spouse variant Maria de Jesus; retain this node per João (1893) baptism pending primary marriage record.",
+      "married": "1844, Santo António, Funchal (índice secundário)",
+      "sources": "https://geneall.net/en/name/882987/manuel-gomes-da-silva/"
+    },
+    "rels": {
+      "spouses": [
+        "manoel_gomes_da_silva"
+      ],
+      "children": [
+        "jose_silva_pai"
+      ]
+    }
+  },
+  {
+    "id": "joao_andrade",
+    "data": {
+      "first name": "João",
+      "last name": "Andrade",
+      "gender": "M",
+      "notes": "Avô materno de Maria Rodrigues Cró (pela linha de Virgínia Rodrigues). Pai de Virgínia Andrade (b. Jan 1888). Filha Virgínia Andrade (b. Janeiro 1888) provável nascimento da Virgínia Rodrigues casada com Manuel Rodrigues Cró (jovem) em 1910; não comprovado. Avô materno de Alfredo (1914) e Jaime (1919), filhos de Manuel Rodrigues Cró + Virgínia Rodrigues; registos ABM citam João de Andrade + Maria Mathilde Fernandes Neves (ABM, PT/ABM/CRCFUN/001/00020/000992, Liv. 4172, f. 497). Avô materno de Alfredo (1914) e Jaime (1919), filhos de Manuel Rodrigues Cró + Virgínia Rodrigues; registos ABM citam João de Andrade + Maria Mathilde Fernandes Neves (ABM, PT/ABM/CRCFUN/001/00042/000102, Liv. 4198, f. 52).",
+      "job": "Trabalhador"
+    },
+    "rels": {
+      "spouses": [
+        "maria_matilde_fernandes_neves"
+      ],
+      "children": [
+        "virginia_andrade",
+        "virginia_jesus"
+      ]
+    }
+  },
+  {
+    "id": "maria_matilde_fernandes_neves",
+    "data": {
+      "first name": "Maria Matilde",
+      "last name": "Fernandes Neves",
+      "gender": "F",
+      "notes": "Avó materna de Maria Rodrigues Cró (pela linha de Virgínia Rodrigues). Mãe de Virgínia Andrade (b. Jan 1888). Filha Virgínia Andrade (b. Janeiro 1888) provável nascimento da Virgínia Rodrigues casada com Manuel Rodrigues Cró (jovem) em 1910; não comprovado. Avó materna de Alfredo (1914) e Jaime (1919), filhos de Manuel Rodrigues Cró + Virgínia Rodrigues; registos ABM citam João de Andrade + Maria Mathilde Fernandes Neves (ABM, PT/ABM/CRCFUN/001/00020/000992, Liv. 4172, f. 497). Avó materna de Alfredo (1914) e Jaime (1919), filhos de Manuel Rodrigues Cró + Virgínia Rodrigues; registos ABM citam João de Andrade + Maria Mathilde Fernandes Neves (ABM, PT/ABM/CRCFUN/001/00042/000102, Liv. 4198, f. 52)."
+    },
+    "rels": {
+      "spouses": [
+        "joao_andrade"
+      ],
+      "children": [
+        "virginia_andrade",
+        "virginia_jesus"
+      ]
+    }
+  },
+  {
+    "id": "virginia_andrade",
+    "data": {
+      "first name": "Virgínia",
+      "last name": "Andrade",
+      "gender": "F",
+      "born": "Janeiro 1888",
+      "notes": "Baptizada 5 Fevereiro 1888, filha de João d'Andrade + Maria Mathilde Fernandes Neves (índice, sem imagem). Pode ser a Virgínia Rodrigues que casou com Manuel Rodrigues Cró (jovem) em 1910; mudança de apelido não comprovada porque falta f.10v do casamento. Mantida como nó separado até haver prova. Alfredo (10 Agosto 1914) registo identifica João de Andrade + Maria Mathilde Fernandes Neves como avós maternos, corroborando a possível ligação a Virgínia Rodrigues; ainda não fundir sem prova direta (ABM, PT/ABM/CRCFUN/001/00020/000992, Liv. 4172, f. 497). Jaime (15 Janeiro 1919) registo identifica João de Andrade + Maria Mathilde Fernandes Neves como avós maternos, corroborando a possível ligação a Virgínia Rodrigues; ainda não fundir sem prova direta (ABM, PT/ABM/CRCFUN/001/00042/000102, Liv. 4198, f. 52).",
+      "sources": "Baptismo: FamilySearch (índice) — https://www.familysearch.org/ark:/61903/1:1:6JM4-TLPX?lang=en"
+    },
+    "rels": {
+      "parents": [
+        "joao_andrade",
+        "maria_matilde_fernandes_neves"
+      ]
+    }
+  },
+  {
+    "id": "alfredo_rodrigues_cro",
+    "data": {
+      "first name": "Alfredo",
+      "last name": "Rodrigues Cró",
+      "gender": "M",
+      "born": "20 Setembro 1888",
+      "born place": "Santo António, Funchal",
+      "notes": "Baptizado 26 Dezembro 1888, Santo António, filho de Manuel Rodrigues Cró (trabalhador) + Virgínia de Jesus Camacho. Não confundir com o Alfredo de São Martinho (1891), pessoa diferente.",
+      "sources": "Baptismo: FamilySearch (imagem) — https://www.familysearch.org/ark:/61903/1:1:6NG8-HZYL?lang=en"
+    },
+    "rels": {
+      "parents": [
+        "manuel_rodrigues_cro_senior",
+        "virginia_jesus_senior"
+      ]
+    }
+  },
+  {
+    "id": "maria_cro_senior",
+    "data": {
+      "first name": "Maria",
+      "last name": "Cró",
+      "gender": "F",
+      "notes": "Irmã indicada em índice como filha do casal Manuel Rodrigues Cró (mais velho) + Virgínia de Jesus Camacho; apenas índice, sem imagem transcrita. Não fundir com pessoas de mesmo nome de outros ramos."
+    },
+    "rels": {
+      "parents": [
+        "manuel_rodrigues_cro_senior",
+        "virginia_jesus_senior"
+      ]
+    }
+  },
+  {
+    "id": "antonio_cro_senior",
+    "data": {
+      "first name": "António",
+      "last name": "Cró",
+      "gender": "M",
+      "notes": "Irmão indicada em índice como filha do casal Manuel Rodrigues Cró (mais velho) + Virgínia de Jesus Camacho; apenas índice, sem imagem transcrita. Não fundir com pessoas de mesmo nome de outros ramos."
+    },
+    "rels": {
+      "parents": [
+        "manuel_rodrigues_cro_senior",
+        "virginia_jesus_senior"
+      ]
+    }
+  },
+  {
+    "id": "antonia_cro_senior",
+    "data": {
+      "first name": "Antónia",
+      "last name": "Cró",
+      "gender": "F",
+      "notes": "Irmã indicada em índice como filha do casal Manuel Rodrigues Cró (mais velho) + Virgínia de Jesus Camacho; apenas índice, sem imagem transcrita. Não fundir com pessoas de mesmo nome de outros ramos."
+    },
+    "rels": {
+      "parents": [
+        "manuel_rodrigues_cro_senior",
+        "virginia_jesus_senior"
+      ]
+    }
+  },
+  {
+    "id": "joao_rodrigues_cro_senior",
+    "data": {
+      "first name": "João Rodrigues",
+      "last name": "Cró",
+      "gender": "M",
+      "notes": "Irmão indicada em índice como filha do casal Manuel Rodrigues Cró (mais velho) + Virgínia de Jesus Camacho; apenas índice, sem imagem transcrita. Não fundir com pessoas de mesmo nome de outros ramos."
+    },
+    "rels": {
+      "parents": [
+        "manuel_rodrigues_cro_senior",
+        "virginia_jesus_senior"
+      ]
+    }
+  },
+  {
+    "id": "alfredo_rodrigues_cro_1914",
+    "data": {
+      "first name": "Alfredo",
+      "last name": "Rodrigues Cró",
+      "gender": "M",
+      "born": "10 Agosto 1914",
+      "born place": "Santo António, Funchal",
+      "notes": "Filho de Manuel Rodrigues Cró (mais novo) + Virgínia Rodrigues / Virgínia de Jesus Cró. Irmão de Maria Rodrigues Cró (b. 18 Dezembro 1916). Registo confirma avós maternos João de Andrade + Maria Mathilde Fernandes Neves. Não confundir Alfredo (1914) com o tio Alfredo Rodrigues Cró (b. 20 Setembro 1888), filho do casal Cró mais velho.",
+      "sources": "ABM, PT/ABM/CRCFUN/001/00020/000992, Liv. 4172, f. 497"
+    },
+    "rels": {
+      "parents": [
+        "manuel_cro",
+        "virginia_jesus"
+      ]
+    }
+  },
+  {
+    "id": "jaime_rodrigues_cro",
+    "data": {
+      "first name": "Jaime",
+      "last name": "Rodrigues Cró",
+      "gender": "M",
+      "born": "15 Janeiro 1919",
+      "born place": "Santo António, Funchal",
+      "notes": "Filho de Manuel Rodrigues Cró (mais novo) + Virgínia Rodrigues / Virgínia de Jesus Cró. Irmão de Maria Rodrigues Cró (b. 18 Dezembro 1916). Registo confirma avós maternos João de Andrade + Maria Mathilde Fernandes Neves. Não confundir Alfredo (1914) com o tio Alfredo Rodrigues Cró (b. 20 Setembro 1888), filho do casal Cró mais velho.",
+      "sources": "ABM, PT/ABM/CRCFUN/001/00042/000102, Liv. 4198, f. 52"
+    },
+    "rels": {
+      "parents": [
+        "manuel_cro",
+        "virginia_jesus"
+      ]
+    }
+  },
+  {
+    "id": "antonio_gomes_1804",
+    "data": {
+      "first name": "António",
+      "last name": "Gomes",
+      "gender": "M",
+      "notes": "Casal indicado por índice secundário de casamento (1804), atribuído nos relatórios aos pais de Joana de Jesus; possível intervalo geracional incompatível (c. 75 anos até Joana b. c. 1879). Identidade e filiação por confirmar em registo primário. Não fundir com António Gomes da Silva + Joana da Encarnação, casal distinto associado ao registo de 1913. Índice de casamento Geneall Plus / Nós Portugueses + AHM Índices Funchal; secundário, sem imagem primária anexada. Possível geração errada se atribuído a Joana de Jesus (b. c. 1879). Separado do casal António Gomes da Silva + Joana da Encarnação documentado em 1913.",
+      "married": "1804, Santo António, Funchal (índice secundário)",
+      "sources": "https://geneall.net/en/name/880731/antonio-gomes/"
+    },
+    "rels": {
+      "spouses": [
+        "joana_encarnacao_1804"
+      ]
+    }
+  },
+  {
+    "id": "joana_encarnacao_1804",
+    "data": {
+      "first name": "Joana",
+      "last name": "da Encarnação",
+      "gender": "F",
+      "notes": "Casal indicado por índice secundário de casamento (1804), atribuído nos relatórios aos pais de Joana de Jesus; possível intervalo geracional incompatível (c. 75 anos até Joana b. c. 1879). Identidade e filiação por confirmar em registo primário. Não fundir com António Gomes da Silva + Joana da Encarnação, casal distinto associado ao registo de 1913. Índice de casamento Geneall Plus / Nós Portugueses + AHM Índices Funchal; secundário, sem imagem primária anexada. Possível geração errada se atribuído a Joana de Jesus (b. c. 1879). Separado do casal de nomes semelhantes associado ao registo de 1913.",
+      "married": "1804, Santo António, Funchal (índice secundário)",
+      "sources": "https://geneall.net/en/name/880731/antonio-gomes/"
+    },
+    "rels": {
+      "spouses": [
+        "antonio_gomes_1804"
+      ]
+    }
+  }
 ]

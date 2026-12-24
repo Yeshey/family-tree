@@ -2,22 +2,84 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Family Tree</title>
-    <script type="module" crossorigin src="/family-tree/assets/index-LahKQT3e.js"></script>
-    <link rel="stylesheet" crossorigin href="/family-tree/assets/index-CcoK-7Li.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta
+      name="description"
+      content="Interactive family tree centered on João Filipe Silva de Almeida: paternal branch to one side, maternal branch to the other, descendants below."
+    />
+    <meta name="theme-color" content="#0b1220" />
+    <title>Family Tree · Silva · Almeida</title>
+    <link rel="icon" type="image/svg+xml" href="/family-tree/favicon.svg" />
+    <script type="module" crossorigin src="/family-tree/assets/index-Cxx70Or0.js"></script>
+    <link rel="stylesheet" crossorigin href="/family-tree/assets/index-C-e1JeCj.css">
   </head>
-  <body>
-    <div id="FamilyChart" class="f3 f3-cont"></div>
+  <body data-theme="dark">
+    <div id="app">
+      <header id="toolbar">
+        <div class="brand">
+          <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
+            <path d="M16 27V16" />
+            <path d="M16 19H7.5V9" />
+            <path d="M16 19h8.5V9" />
+            <circle cx="16" cy="27" r="2.4" />
+            <circle cx="7.5" cy="7.5" r="2.6" />
+            <circle cx="24.5" cy="7.5" r="2.6" />
+          </svg>
+          <div class="brand-text">
+            <span class="brand-title">Family Tree</span>
+            <span class="brand-sub">Centered on <strong id="focus-name">…</strong></span>
+          </div>
+        </div>
 
-    <div id="detail-panel" class="hidden">
-      <button id="detail-close">✕</button>
-      <div id="detail-content"></div>
+        <div class="search-wrap" id="search-wrap">
+          <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="11" cy="11" r="6.5" />
+            <path d="m16 16 4.5 4.5" />
+          </svg>
+          <input
+            id="search-input"
+            type="search"
+            placeholder="Search a person…"
+            autocomplete="off"
+            spellcheck="false"
+            role="combobox"
+            aria-label="Search a person"
+            aria-expanded="false"
+            aria-controls="search-results"
+          />
+          <div id="search-results" class="search-results" role="listbox"></div>
+        </div>
+
+        <div class="toolbar-actions">
+          <button type="button" id="btn-me" class="btn btn-primary" title="Recenter on João Filipe">
+            <span aria-hidden="true">⌂</span><span class="btn-text">Me</span>
+          </button>
+          <button type="button" id="btn-fit" class="btn" title="Fit everyone on screen (0)">
+            <span aria-hidden="true">⤢</span><span class="btn-text">Fit</span>
+          </button>
+          <button type="button" id="btn-focus" class="btn icon-only" title="Center and zoom on current person" aria-label="Center and zoom on current person">
+            <span aria-hidden="true">◎</span>
+          </button>
+          <div class="zoom-group" role="group" aria-label="Zoom">
+            <button type="button" id="btn-zoom-out" class="btn icon-only" title="Zoom out (−)" aria-label="Zoom out">−</button>
+            <span id="zoom-label" class="zoom-label" aria-live="off">100%</span>
+            <button type="button" id="btn-zoom-in" class="btn icon-only" title="Zoom in (+)" aria-label="Zoom in">+</button>
+          </div>
+          <button type="button" id="btn-theme" class="btn icon-only" title="Switch theme" aria-label="Switch theme">☀</button>
+        </div>
+      </header>
+
+      <main id="canvas" aria-label="Interactive family tree">
+        <div id="world"></div>
+        <div id="legend" class="legend" aria-label="Tree regions"></div>
+        <div id="hint" class="hint"></div>
+      </main>
+
+      <aside id="detail-panel" class="detail-panel hidden" aria-hidden="true" aria-label="Person details">
+        <button type="button" id="detail-close" aria-label="Close details" title="Close (Esc)">×</button>
+        <div id="detail-body"></div>
+      </aside>
     </div>
-
-    <div id="toolbar">
-      <button id="theme-toggle">🌙 / ☀️</button>
-    </div>
-
+    <noscript>This family tree needs JavaScript enabled.</noscript>
   </body>
 </html>
