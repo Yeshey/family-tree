@@ -1,0 +1,12 @@
+# Marques and Rodrigues Cró line
+
+Updated 24 Dec 2026. See [consolidated report](research-report-2026-12-24.md) for full context and uncertainty notes.
+
+- Manuel Marques Júnior and Joana de Jesus married 16 Jul 1902 in Santo António, Funchal; ages 35/23; residence Trapiche. Available image f.8v is partial; f.9 is missing. Parents read as Manuel Marques (senior) + Joana das Mercês, and António Gomes… + provisional Joana Encarnação. [ABM 400229](https://arquivo-abm.madeira.gov.pt/descriptions/400229)
+- Their six children are Maria (1903), João (1905), Joana (1907), António (1910), José (1913), and Luís (1917). José married Maria Rodrigues Cró in 1939 and died in Curaçao on 18 Dec 1984. [FamilySearch death](https://www.familysearch.org/ark:/61903/1:1:6PMK-LRQY?lang=en)
+- Maria Rodrigues Cró was born 18 Dec 1916, Santo António, record 1567; parents Manuel Rodrigues Cró (younger) and Virgínia Rodrigues. [ABM 2591640](https://arquivo-abm.madeira.gov.pt/descriptions/2591640)
+- Younger Manuel and Virgínia married 25 Apr 1910; f.10 is available and f.10v is missing. Virgínia Andrade (1888) may be the same woman, but keep the nodes separate pending proof. [ABM marriage](https://arquivo-abm.madeira.gov.pt/descriptions/400647) · [FamilySearch index](https://www.familysearch.org/ark:/61903/1:1:6JM4-TLPX?lang=en)
+- Elder Manuel + Virgínia de Jesus Camacho are the primary-source parents of Alfredo (1888) and indexed siblings. Do not merge the São Martinho Alfredo (1891) or secondary conflicting trees. [FamilySearch](https://www.familysearch.org/ark:/61903/1:1:6NG8-HZYL?lang=en)
+- The younger couple also had Alfredo (10 Aug 1914; ABM `PT/ABM/CRCFUN/001/00020/000992`, Liv. 4172, f.497) and Jaime (15 Jan 1919; ABM `PT/ABM/CRCFUN/001/00042/000102`, Liv. 4198, f.52). Alfredo 1914 is nephew, not the 1888 uncle. Both births give maternal grandparents João de Andrade + Maria Mathilde Fernandes Neves; this strengthens but does not conclusively prove the Virgínia Andrade identity link.
+- Secondary marriage-year leads: Manuel Marques senior + Joana das Mercês, 1875; António Gomes + Joana da Encarnação, 1804, flagged as a generation-gap lead and kept separate from the later 1913 António Gomes da Silva + Joana da Encarnação. [Report #4](research-report-4-final.md)
+- Portrait photos not confirmed. Follow up ABM passport register `PT/ABM/GCFUN/002/00011`, portraits reportedly from f.266 (Sep 1927).

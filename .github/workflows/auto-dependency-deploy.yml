@@ -1,4 +1,4 @@
-name: Weekly Dependency Update and Deploy
+name: Weekly Dependency Update
 
 on:
   schedule:
@@ -7,72 +7,72 @@ on:
 
 permissions:
   contents: write
+  issues: write
+
+concurrency:
+  group: dependency-update
+  cancel-in-progress: false
 
 jobs:
-  update-and-deploy:
-    name: Update Dependencies & Deploy
+  update:
+    name: Update dependencies safely
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout Repository
+      - name: Checkout
         uses: actions/checkout@v4
         with:
           fetch-depth: 0
 
-      - name: Read .nvmrc
-        id: node_version
-        run: echo "NODE_VERSION=$(cat .nvmrc | xargs)" >> $GITHUB_OUTPUT
-
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: ${{ steps.node_version.outputs.NODE_VERSION }}
-          cache: 'npm'
+          node-version-file: .nvmrc
+          cache: npm
 
-      - name: Configure Git User
+      - name: Install current dependencies
+        run: npm ci
+
+      - name: Check for outdated dependencies (informational)
+        run: npm outdated || true
+
+      - name: Update dependencies within the lockfile ranges
+        run: npm update
+
+      - name: Check whether dependencies changed
+        id: changes
+        run: |
+          if git status --porcelain package.json package-lock.json | grep -qE '^[ MARC?]{2}'; then
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Validate, test and build with updated dependencies
+        if: steps.changes.outputs.changed == 'true'
+        run: npm test && npm run build
+
+      - name: Commit and push only when everything passes
+        if: steps.changes.outputs.changed == 'true'
         run: |
           git config user.name "GitHub Actions Bot"
           git config user.email "actions@github.com"
-
-      - name: Install Dependencies (Clean Install)
-        run: npm ci
-
-      - name: Check for Outdated Dependencies (Informational)
-        run: npm outdated || true
-
-      - name: Update Dependencies
-        run: npm update
-
-      - name: Check for file changes
-        id: check_changes
-        run: |
-          if git status --porcelain package-lock.json package.json | grep -qE '^\s?[AM]'; then
-            echo "changes_detected=true" >> $GITHUB_OUTPUT
-          else
-            echo "changes_detected=false" >> $GITHUB_OUTPUT
-          fi
-
-      - name: Build Project
-        if: steps.check_changes.outputs.changes_detected == 'true'
-        run: npm run build
-
-      - name: Commit Dependency Updates
-        if: steps.check_changes.outputs.changes_detected == 'true'
-        run: |
           git add package.json package-lock.json
-          if ! git diff --staged --quiet; then
-            git commit -m "chore(deps): automatically update npm dependencies"
+          if git diff --staged --quiet; then
+            echo "Nothing to commit."
+            exit 0
           fi
+          git commit -m "chore(deps): weekly npm dependency update"
+          git push origin HEAD:main
 
-      - name: Push Changes to Main Branch
-        if: steps.check_changes.outputs.changes_detected == 'true'
-        run: git push origin main
-
-      - name: Deploy to GitHub Pages
-        if: steps.check_changes.outputs.changes_detected == 'true'
-        uses: peaceiris/actions-gh-pages@v4
-        with:
-          github_token: ${{ secrets.GITHUB_TOKEN }}
-          publish_dir: ./dist
-          user_name: 'GitHub Actions Bot'
-          user_email: 'actions@github.com'
-          commit_message: "Deploy: ${{ github.event_name }} triggered by ${{ github.actor }} - ${{ github.sha }}"
+      # On success, the push to main triggers deploy.yml, which tests and deploys again.
+      # On failure nothing is committed, so the live site stays on the last known-good build.
+      - name: Open an issue if the update fails
+        if: failure()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          title="Weekly dependency update failed"
+          existing=$(gh issue list --state open --search "$title in:title" --json number --jq 'length')
+          if [ "$existing" = "0" ]; then
+            gh issue create --title "$title" --body "The scheduled dependency update failed its checks (validation, layout tests or build). Nothing was committed or deployed, so the live site is unchanged. See the workflow run: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+          fi
