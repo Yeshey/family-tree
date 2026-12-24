@@ -14,7 +14,7 @@ in the middle:
   dates, occupation, notes and clickable parents / partners / children / siblings.
 - **Search** (`/` to focus, arrow keys + Enter), **drag** to pan, **scroll / pinch** to
   zoom, `+`/`-`/`0` keyboard shortcuts, and three themes: **parchment** (default,
-  inspired by `docs/reference/tree-style-reference.jpg`), **light**, and **dark**.
+  inspired by `docs/reference/tree-style-reference.png`), **light**, and **dark**.
 - Distant generations fade and shrink slightly, with descendants receding the most, to
   keep the hierarchy readable when the whole tree is visible.
 
@@ -22,7 +22,7 @@ in the middle:
 
 ## Reference & research
 
-- [`docs/reference/tree-style-reference.jpg`](docs/reference/tree-style-reference.jpg) —
+- [`docs/reference/tree-style-reference.png`](docs/reference/tree-style-reference.png) —
   visual reference for the parchment/antique-map look and the smaller, lighter
   descendants.
 - [`docs/research-prompt.md`](docs/research-prompt.md) — copy-paste prompt for a browser
