@@ -2,9 +2,11 @@
 Date accessed: 24 Dec 2026. Read-only; repo Yeshey/family-tree public/data.json (149 people) not edited.
 Line reports: paternal.md, maternal-silva.md, maternal-marques-cro.md (same folder).
 
+**Later family correction:** Hermínio's parents are Amador de Almeida + Deolinda do Carmo Sousa; “Isabela” in this report was incorrect. Clarinda's parents are Benjamin dos Santos + Irene Clutilde da Costa (archival variants Benjamim dos Santos, Irene Clotilde da Costa). Names are family-provided; primary civil/parish records remain pending. The zero-result searches below preserve earlier reported spellings.
+
 ## A. Summary
 Confirmed record-level facts concentrated in maternal line, Santo António parish, Funchal.
-Paternal line (Amador/Isabela, Benjamim/Irene, Herminio/Clarinda): 0 records found in ABM Travessa index or public web.
+Paternal line (reported at the time as Amador/Isabela and Benjamim/Irene, since corrected by family): 0 records found in ABM Travessa index or public web.
 Key correction: Martinho Gomes da Silva's parents are João Gomes da Silva + Maria de Jesus da Silva (1960 marriage image), not José Silva + Maria as in tree. José Silva is likely one generation earlier (candidate: José Gomes da Silva, father of João b.1893).
 
 ## B. Confirmed facts

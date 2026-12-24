@@ -47,9 +47,9 @@ Your goals, in priority order:
 KNOWN DIRECT ANCESTORS TO START FROM (from public/data.json)
 - Father: Rui Manuel dos Santos Almeida, born 27 January 1970.
   - Paternal grandfather: Herminio de Sousa Almeida.
-    - His parents: Amador de Almeida and Isabela.
+    - His parents: Amador de Almeida and Deolinda do Carmo Sousa (family-confirmed; primary civil/parish records pending; “Isabela” was incorrect).
   - Paternal grandmother: Clarinda Dos Santos Almeida.
-    - Her parents: Benjamim dos Santos and Irene dos Santos.
+    - Her parents: Benjamin dos Santos and Irene Clutilde da Costa (family-confirmed; primary civil/parish records pending; archival variants Benjamim dos Santos and Irene Clotilde da Costa).
 - Mother: Tânia José Marques Silva de Almeida, born 13 September 1974.
   - Maternal grandfather: Martinho Gomes da Silva.
     - His parents: José Silva (a carpenter, "carpinteiro", who died young of alcoholism)
@@ -153,13 +153,12 @@ ancestors above. Then begin browsing. Do not edit any repository files.
 
 ### Research priority list
 
-1. Herminio de Sousa Almeida + Clarinda Dos Santos Almeida — marriage and parents
-   (Amador de Almeida, Isabela; Benjamim dos Santos, Irene dos Santos).
+1. Herminio de Sousa Almeida + Clarinda Dos Santos Almeida — marriage and primary-record verification of family-confirmed parents (Amador de Almeida + Deolinda do Carmo Sousa; Benjamin dos Santos + Irene Clutilde da Costa; archival variants Benjamim dos Santos + Irene Clotilde da Costa).
 2. Martinho Gomes da Silva + Cidália Rodrigues Marques — marriage and parents
    (José Silva, Maria; José Marques, Maria Rodrigues Cró).
 3. José Marques + Maria Rodrigues Cró — marriage, baptism, death; parents Manuel
    Marques, Joana das Mercês Marques, Manuel Cró, Virgínia de Jesus.
-4. Parents of Amador de Almeida, Isabela, Benjamim dos Santos, Irene dos Santos,
+4. Parents of Amador de Almeida, Deolinda do Carmo Sousa, Benjamin dos Santos, Irene Clutilde da Costa,
    Manuel Marques, Joana das Mercês Marques, Manuel Cró, Virgínia de Jesus, José Silva,
    Maria — the generation before the current oldest layer.
 5. Collateral families with notes that can be documented (e.g. João Gomes da Silva's

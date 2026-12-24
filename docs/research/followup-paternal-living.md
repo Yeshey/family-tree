@@ -2,7 +2,7 @@
 
 Updated 24 Dec 2026. See [consolidated report](research-report-2026-12-24.md).
 
-Family-provided, unconfirmed: Rui's origin is Aveiro; Hermínio and Clarinda live in São Bernardo; Clarinda is from Mortágua; Hermínio may be from Sobrosa or Mortágua; the couple may have married in Mortágua. Sobrosa is within Paróquia de Espinho, Mortágua. Reported parents are Amador + Isabela and Benjamim + Irene.
+Direct family confirmation: Hermínio's parents are Amador de Almeida + Deolinda do Carmo Sousa (earlier “Isabela” was incorrect); Clarinda's parents are Benjamin dos Santos + Irene Clutilde da Costa. Archival variants: Benjamim dos Santos and Irene Clotilde da Costa. Status: **family-provided (confirmed by family, primary civil/parish records still pending)**. Other family-provided details remain unverified: Rui's Aveiro origin; Hermínio and Clarinda's current residence in São Bernardo; Clarinda's Mortágua origin; Hermínio's possible birth in Sobrosa or Mortágua; and the couple's possible Mortágua marriage. Sobrosa is within Paróquia de Espinho, Mortágua.
 
 The exact indexed searches described in the follow-up report did not locate these people. Browse Espinho and Mortágua parish books and consult civil archives for eligible records. No addresses, telephone numbers, or directory details are included here. Vitalina and Sabrina remain unverified leads; no identification is made for the 33 unknowns or seven reported Massachusetts children.
 

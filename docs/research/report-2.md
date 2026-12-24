@@ -1,5 +1,7 @@
 # Genealogy follow-up report #2 — 24 Dec 2026
 
+**Later family correction:** Hermínio's parents are Amador de Almeida + Deolinda do Carmo Sousa (the earlier “Isabela” name was incorrect); Clarinda's parents are Benjamin dos Santos + Irene Clutilde da Costa (archival variants Benjamim dos Santos and Irene Clotilde da Costa). Status: family-provided, confirmed by family; primary civil/parish records pending. The searches below preserve earlier spellings as historical search terms.
+
 Read-only; repo not edited. Supersedes the earlier draft of report #2.
 
 Family info added by João (24 Dec): father Rui is from Aveiro; Hermínio + Clarinda
@@ -76,11 +78,11 @@ is unsupported.
 
 ### Paternal Mortágua / Sobrosa / São Bernardo
 
-- 0 indexed records in FamilySearch for: Amador + Isabela, Benjamim + Irene, Hermínio
+- 0 indexed records in FamilySearch for the earlier reported spellings Amador + Isabela, Benjamim + Irene, Hermínio
   full name, Hermínio + Clarinda in Mortágua, Clarinda's parents Benjamim + Irene,
   Vitalina — all negative exact searches. Collections: Portugal Civil 1437-2023,
   Viseu Catholic 1523-1989 index-only mainland.
-- Family-provided (João, unconfirmed): Rui from Aveiro; Clarinda from Mortágua;
+- Family-provided (parent names later confirmed by family; primary records pending): Rui from Aveiro; Clarinda from Mortágua;
   Hermínio from Sobrosa/Mortágua; married in Mortágua; live in São Bernardo now.
 
 ## C. Relink plan for existing IDs

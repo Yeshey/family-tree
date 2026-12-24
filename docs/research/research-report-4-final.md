@@ -2,6 +2,8 @@
 
 This final online pass adds confirmed ABM birth records and secondary marriage-index leads. “Confirmed” below refers to the source report's record assessment; the marriage years are **index-only secondary citations**, not parish-image verification. The supplied report says Digitarq timed out and that several indexes were negative; no unviewed material is treated as browsed.
 
+**Later direct family correction:** Hermínio de Sousa Almeida's parents are **Amador de Almeida + Deolinda do Carmo Sousa**; “Isabela” was incorrect. Clarinda dos Santos Almeida's parents are **Benjamin dos Santos + Irene Clutilde da Costa**. Archival spelling variants: **Benjamim dos Santos** and **Irene Clotilde da Costa**. Status: **family-provided (confirmed by family, primary civil/parish records still pending)**. The earlier negative-search references below preserve what the online pass searched at that time; they are not current names or disproof of the family confirmation.
+
 ## Confirmed additions
 
 ### Children of the younger Cró couple
@@ -30,7 +32,7 @@ The tree links Manuel Rodrigues Cró (elder) to the existing Manuel Gomes Camach
 ## Collateral and conflicting leads — report only, do not merge
 
 - MyHeritage Santo António Cró collateral cluster: António Rodrigues Coró (born 1744; parents Manuel + Maria Gomes; wife Catarina), Francisco (born 1787), José (born 1781; mother conflict), and a portrait lead for Maria Zélia Rodrigues Cró (1944–2022). None is merged into the confirmed main line.
-- Possible Espinho paternal cluster: Anna Maria dos Santos (died 1881, Vila Boa, Espinho), husband António d'Almeida, son Joaquim (1845–1899), and a portrait lead for Ricardina (born 1884, Espinho). This does not confirm Amador or Benjamim. The supplied pass reports no matches for Amador + Isabela or Benjamim + Irene in FamilySearch, Geneall, MyHeritage, Nós Portugueses, or CEPESE.
+- Possible Espinho paternal cluster: Anna Maria dos Santos (died 1881, Vila Boa, Espinho), husband António d'Almeida, son Joaquim (1845–1899), and a portrait lead for Ricardina (born 1884, Espinho). This cluster does not establish a connection to Amador de Almeida or Benjamin dos Santos. The supplied pass's searches for the previously reported Amador + Isabela and Benjamim + Irene names returned no matches in FamilySearch, Geneall, MyHeritage, Nós Portugueses, or CEPESE; those are historical search terms, not current names.
 - Keep separate: Manuel Gomes Camacho with Ana Rosa vs Ana de Jesus; Manuel Gomes da Silva with Maria da Silva vs Maria de Jesus; José Gomes Camacho 1837 vs 1865; António Gomes 1804 vs the later similarly named couple; conflicting Geni/Geneanet/MyHeritage Maria and Augusta records; Alfredo São Martinho (1891); and Boston passenger João (reported 1897) vs João Gomes da Silva (1893).
 - Ancestry manual-view lead: collection 8745, record 2423151. Do not merge without checking the manifest.
 

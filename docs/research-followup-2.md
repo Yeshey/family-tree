@@ -164,7 +164,7 @@ the parish of Espinho, Mortágua — browse, don't exact-name-search.
 Sources to try:
 - Digitarq ADVIS (digitarq.arquivos.pt): browse-only digitized books for Paróquia de
   Espinho [Mortágua] (covers Sobrosa) and Mortágua (1542-1898/1900) where FamilySearch
-  has no name index. Search Amador de Almeida × Isabela, Benjamim dos Santos × Irene,
+  has no name index. Search Amador de Almeida × Deolinda do Carmo Sousa, Benjamin dos Santos × Irene Clutilde da Costa,
   Hermínio de Sousa Almeida, Clarinda dos Santos, their parents/children, and Vitalina
   dos Santos Fernandes.
 - Tombo.pt/m/mrt: direct directory of Mortágua parishes (Espinho, Mortágua, Vale de
@@ -180,9 +180,7 @@ Sources to try:
   civil records only with family consent/if public.
 - FamilySearch catalog browse images (not name index) for Mortágua/Espinho/Aveiro;
   Diocese de Viseu/Aveiro records; military recruitment records for Mortágua men.
-- Ask João/family for exact names/surnames of Isabela (Amador's wife) and Irene
-  (Benjamim's wife), Hermínio+Clarinda marriage year/place, and whether any family
-  papers/photos exist.
+- Family later confirmed Amador de Almeida's wife is Deolinda do Carmo Sousa (“Isabela” was incorrect), and Benjamin dos Santos's wife is Irene Clutilde da Costa (archival variant Irene Clotilde da Costa; Benjamin variant Benjamim). Ask only for Hermínio+Clarinda marriage year/place and whether any family papers/photos exist; verify parent names from primary records.
 
 D. OTHER SOURCES AND PLACES
 - Madeira Hemeroteca/newspapers: ABM and edicao.dnoticias.pt/hemeroteca — Diário de

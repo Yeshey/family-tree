@@ -118,17 +118,16 @@ Paternal line (currently zero records):
   Martinho, Monte, São Roque, Santa Luzia, São Pedro, Santo António), Câmara de Lobos,
   Ribeira Brava, Calheta, Ponta do Sol, Machico, Santa Cruz, Santana, São Vicente, Porto
   Moniz, Porto Santo, etc. Search spelling variants: Hermínio / Herminio, Amador de
-  Almeida / Amador Almeida, Isabela / Isabel, Benjamim / Benjamin dos Santos, Irene dos
-  Santos / Irene de Jesus, Clarinda dos Santos / Clarinda de Jesus, "de Sousa Almeida"
-  vs "Sousa Almeida".
-- Search Amador de Almeida + Isabela marriage and Benjamim dos Santos + Irene marriage
+  Almeida / Amador Almeida, Deolinda do Carmo Sousa, Benjamin / Benjamim dos Santos,
+  Irene Clutilde / Clotilde da Costa, Clarinda dos Santos / Clarinda de Jesus, "de Sousa Almeida"
+  vs "Sousa Almeida". “Isabela” was an incorrect earlier family name, not a variant.
+- Search Amador de Almeida + Deolinda do Carmo Sousa marriage and Benjamin dos Santos + Irene Clutilde da Costa marriage
   (approx 1900-1935) and Herminio + Clarinda marriage (approx 1955-1975; marriages over
   50 years old may be public — try civil registration 1963-1976 at ABM/CRC Funchal).
   Also search their baptisms/deaths and Herminio's siblings (António Amador de Almeida,
   José Sousa Almeida, Unknown de Almeida). Luís Miguel's birth only if public or
   family-provided.
-- Ask family (João) for the paternal parish/origin, Isabela's and Irene's surnames, and
-  Herminio + Clarinda's marriage place/year — that is the fastest way to unlock this line.
+- Family has now confirmed the parents' names; ask only for the paternal parish/origin and Herminio + Clarinda's marriage place/year, and verify the names in primary records.
 - If Madeira yields nothing, search mainland Portugal (FamilySearch Portugal
   parish/civil records, Tombo.pt, Arquivo Distrital) and emigration destinations
   (Venezuela, Brazil, USA, France, Jersey/Guernsey, South Africa).

@@ -5,7 +5,8 @@
       "first name": "João Filipe",
       "last name": "Silva de Almeida",
       "gender": "M",
-      "born": "19 July 2002"
+      "born": "19 July 2002",
+      "notes": ""
     },
     "rels": {
       "parents": [
@@ -20,7 +21,8 @@
       "first name": "David",
       "last name": "Silva de Almeida",
       "gender": "M",
-      "born": "20 September 2004"
+      "born": "20 September 2004",
+      "notes": ""
     },
     "rels": {
       "parents": [
@@ -58,7 +60,8 @@
       "first name": "Tânia",
       "last name": "José Marques Silva de Almeida",
       "gender": "F",
-      "born": "13 Setembro 1974"
+      "born": "13 Setembro 1974",
+      "notes": ""
     },
     "rels": {
       "spouses": [
@@ -145,7 +148,8 @@
     "data": {
       "first name": "José Edgar",
       "last name": "Marques da Silva",
-      "gender": "M"
+      "gender": "M",
+      "notes": ""
     },
     "rels": {
       "parents": [
@@ -183,7 +187,8 @@
       "first name": "Magna José",
       "last name": "Marques Silva Vasconcelos",
       "gender": "F",
-      "born": "7 Outubro 1965"
+      "born": "7 Outubro 1965",
+      "notes": ""
     },
     "rels": {
       "parents": [
@@ -229,7 +234,8 @@
       "first name": "Nuno Rodrigo",
       "last name": "Marques da Silva",
       "gender": "M",
-      "born": "17 Março 1980"
+      "born": "17 Março 1980",
+      "notes": ""
     },
     "rels": {
       "parents": [
@@ -243,7 +249,8 @@
     "data": {
       "first name": "Regina",
       "last name": "Nascimento Silva",
-      "gender": "F"
+      "gender": "F",
+      "notes": ""
     },
     "rels": {
       "spouses": [
@@ -260,7 +267,8 @@
     "data": {
       "first name": "Pedro",
       "last name": "Nascimento Silva",
-      "gender": "M"
+      "gender": "M",
+      "notes": ""
     },
     "rels": {
       "parents": [
@@ -291,7 +299,8 @@
     "data": {
       "first name": "Lucas",
       "last name": "Nascimento Silva",
-      "gender": "M"
+      "gender": "M",
+      "notes": ""
     },
     "rels": {
       "parents": [
@@ -305,7 +314,8 @@
     "data": {
       "first name": "Paulo",
       "last name": "Vasconcelos",
-      "gender": "M"
+      "gender": "M",
+      "notes": ""
     },
     "rels": {
       "spouses": [
@@ -323,7 +333,8 @@
     "data": {
       "first name": "Sara Isabel",
       "last name": "Silva Vasconcelos",
-      "gender": "F"
+      "gender": "F",
+      "notes": ""
     },
     "rels": {
       "parents": [
@@ -337,7 +348,8 @@
     "data": {
       "first name": "Rui Martinho",
       "last name": "Silva Vasconcelos",
-      "gender": "M"
+      "gender": "M",
+      "notes": ""
     },
     "rels": {
       "parents": [
@@ -351,7 +363,8 @@
     "data": {
       "first name": "António",
       "last name": "Silva Vasconcelos",
-      "gender": "M"
+      "gender": "M",
+      "notes": ""
     },
     "rels": {
       "parents": [
@@ -365,7 +378,8 @@
     "data": {
       "first name": "Luisa",
       "last name": "Fosquinha",
-      "gender": "F"
+      "gender": "F",
+      "notes": ""
     },
     "rels": {
       "spouses": [
@@ -381,7 +395,8 @@
     "data": {
       "first name": "Marta",
       "last name": "Fosquinha Silva",
-      "gender": "F"
+      "gender": "F",
+      "notes": ""
     },
     "rels": {
       "parents": [
@@ -680,7 +695,8 @@
     "data": {
       "first name": "Nivalda",
       "last name": "Rodrigues Marques Rebolo",
-      "gender": "F"
+      "gender": "F",
+      "notes": ""
     },
     "rels": {
       "parents": [
@@ -751,7 +767,8 @@
     "data": {
       "first name": "João Silvino",
       "last name": "Cró",
-      "gender": "M"
+      "gender": "M",
+      "notes": ""
     },
     "rels": {
       "parents": [
@@ -816,7 +833,8 @@
     "data": {
       "first name": "Almerino",
       "last name": "Rodrigues Marques",
-      "gender": "M"
+      "gender": "M",
+      "notes": ""
     },
     "rels": {
       "parents": [
@@ -841,7 +859,8 @@
     "data": {
       "first name": "Odília",
       "last name": "",
-      "gender": "F"
+      "gender": "F",
+      "notes": ""
     },
     "rels": {
       "spouses": [
@@ -859,7 +878,8 @@
     "data": {
       "first name": "Sandro",
       "last name": "Marques",
-      "gender": "M"
+      "gender": "M",
+      "notes": ""
     },
     "rels": {
       "parents": [
@@ -928,7 +948,8 @@
     "data": {
       "first name": "Carlo",
       "last name": "Marques",
-      "gender": "M"
+      "gender": "M",
+      "notes": ""
     },
     "rels": {
       "parents": [
@@ -997,7 +1018,8 @@
     "data": {
       "first name": "Hélder",
       "last name": "Marques",
-      "gender": "M"
+      "gender": "M",
+      "notes": ""
     },
     "rels": {
       "parents": [
@@ -1017,7 +1039,8 @@
     "data": {
       "first name": "Carolina",
       "last name": "",
-      "gender": "F"
+      "gender": "F",
+      "notes": ""
     },
     "rels": {
       "spouses": [
@@ -1066,7 +1089,8 @@
     "data": {
       "first name": "Mariana",
       "last name": "Marques",
-      "gender": "F"
+      "gender": "F",
+      "notes": ""
     },
     "rels": {
       "parents": [
@@ -1080,7 +1104,8 @@
     "data": {
       "first name": "Carolina",
       "last name": "Marques",
-      "gender": "F"
+      "gender": "F",
+      "notes": ""
     },
     "rels": {
       "parents": [
@@ -1094,7 +1119,8 @@
     "data": {
       "first name": "Zélia",
       "last name": "Rodrigues Marques",
-      "gender": "F"
+      "gender": "F",
+      "notes": ""
     },
     "rels": {
       "parents": [
@@ -1117,7 +1143,8 @@
     "data": {
       "first name": "Celestino",
       "last name": "Rodrigues",
-      "gender": "M"
+      "gender": "M",
+      "notes": ""
     },
     "rels": {
       "spouses": [
@@ -1154,7 +1181,8 @@
     "data": {
       "first name": "Ferdinand",
       "last name": "",
-      "gender": "M"
+      "gender": "M",
+      "notes": ""
     },
     "rels": {
       "spouses": [
@@ -1167,7 +1195,8 @@
     "data": {
       "first name": "Michael",
       "last name": "Rodrigues",
-      "gender": "M"
+      "gender": "M",
+      "notes": ""
     },
     "rels": {
       "parents": [
@@ -1181,7 +1210,8 @@
     "data": {
       "first name": "Suraida",
       "last name": "Marques Rodrigues",
-      "gender": "F"
+      "gender": "F",
+      "notes": ""
     },
     "rels": {
       "parents": [
@@ -1220,7 +1250,8 @@
     "data": {
       "first name": "Vitória",
       "last name": "",
-      "gender": "F"
+      "gender": "F",
+      "notes": ""
     },
     "rels": {
       "parents": [
@@ -1234,7 +1265,8 @@
     "data": {
       "first name": "Lorenzo",
       "last name": "",
-      "gender": "M"
+      "gender": "M",
+      "notes": ""
     },
     "rels": {
       "parents": [
@@ -1248,7 +1280,8 @@
     "data": {
       "first name": "Almerina",
       "last name": "Rodrigues Costa",
-      "gender": "F"
+      "gender": "F",
+      "notes": ""
     },
     "rels": {
       "parents": [
@@ -1268,7 +1301,8 @@
     "data": {
       "first name": "José",
       "last name": "Costa",
-      "gender": "M"
+      "gender": "M",
+      "notes": ""
     },
     "rels": {
       "spouses": [
@@ -1442,7 +1476,8 @@
     "data": {
       "first name": "António",
       "last name": "Marques",
-      "gender": "M"
+      "gender": "M",
+      "notes": ""
     },
     "rels": {
       "parents": [
@@ -1483,7 +1518,8 @@
     "data": {
       "first name": "Fátima",
       "last name": "Marques",
-      "gender": "F"
+      "gender": "F",
+      "notes": ""
     },
     "rels": {
       "parents": [
@@ -1497,7 +1533,8 @@
     "data": {
       "first name": "Conceição",
       "last name": "",
-      "gender": "F"
+      "gender": "F",
+      "notes": ""
     },
     "rels": {
       "spouses": [
@@ -1515,7 +1552,8 @@
     "data": {
       "first name": "António",
       "last name": "Marques",
-      "gender": "M"
+      "gender": "M",
+      "notes": ""
     },
     "rels": {
       "parents": [
@@ -1529,7 +1567,8 @@
     "data": {
       "first name": "Elisabete",
       "last name": "Marques",
-      "gender": "F"
+      "gender": "F",
+      "notes": ""
     },
     "rels": {
       "parents": [
@@ -1543,7 +1582,8 @@
     "data": {
       "first name": "Olina",
       "last name": "Marques",
-      "gender": "F"
+      "gender": "F",
+      "notes": ""
     },
     "rels": {
       "parents": [
@@ -1563,7 +1603,8 @@
     "data": {
       "first name": "José",
       "last name": "",
-      "gender": "M"
+      "gender": "M",
+      "notes": ""
     },
     "rels": {
       "spouses": [
@@ -1579,7 +1620,8 @@
     "data": {
       "first name": "Rubina",
       "last name": "",
-      "gender": "F"
+      "gender": "F",
+      "notes": ""
     },
     "rels": {
       "parents": [
@@ -1616,7 +1658,8 @@
     "data": {
       "first name": "Francisco",
       "last name": "",
-      "gender": "M"
+      "gender": "M",
+      "notes": ""
     },
     "rels": {
       "parents": [
@@ -1630,7 +1673,8 @@
     "data": {
       "first name": "Luís",
       "last name": "Marques",
-      "gender": "M"
+      "gender": "M",
+      "notes": ""
     },
     "rels": {
       "parents": [
@@ -1686,7 +1730,8 @@
     "data": {
       "first name": "Lúcia",
       "last name": "Marques",
-      "gender": "F"
+      "gender": "F",
+      "notes": ""
     },
     "rels": {
       "parents": [
@@ -1700,7 +1745,8 @@
     "data": {
       "first name": "Bernardete",
       "last name": "Marques",
-      "gender": "F"
+      "gender": "F",
+      "notes": ""
     },
     "rels": {
       "parents": [
@@ -1729,7 +1775,8 @@
     "data": {
       "first name": "Maria",
       "last name": "Marques",
-      "gender": "F"
+      "gender": "F",
+      "notes": ""
     },
     "rels": {
       "parents": [
@@ -1781,7 +1828,8 @@
     "data": {
       "first name": "Leonel",
       "last name": "",
-      "gender": "M"
+      "gender": "M",
+      "notes": ""
     },
     "rels": {
       "parents": [
@@ -1796,7 +1844,7 @@
       "first name": "Herminio",
       "last name": "de Sousa Almeida",
       "gender": "M",
-      "notes": "Nascido na Sobrosa (lugar da Paróquia de Espinho, concelho de Mortágua, distrito de Viseu) ou Mortágua — pensamento familiar, não confirmado. Residência actual: São Bernardo, Aveiro. Casamento em Mortágua (pensado). Pais Amador + Isabela — informação familiar não confirmada. 0 registos indexados em FamilySearch/Geneall/MyHeritage."
+      "notes": "Nascido na Sobrosa (lugar da Paróquia de Espinho, concelho de Mortágua, distrito de Viseu) ou Mortágua; origem e local de casamento ainda carecem de registo primário. Residência familiar indicada: São Bernardo, Aveiro. Pais confirmados pela família: Amador de Almeida + Deolinda do Carmo Sousa; family-provided (confirmed by family, primary civil/parish records still pending)."
     },
     "rels": {
       "spouses": [
@@ -1808,7 +1856,7 @@
       ],
       "parents": [
         "amador_almeida",
-        "isabela_almeida"
+        "deolinda_do_carmo_sousa"
       ]
     }
   },
@@ -1818,7 +1866,7 @@
       "first name": "Clarinda",
       "last name": "Dos Santos Almeida",
       "gender": "F",
-      "notes": "De Mortágua; casamento em Mortágua (pensado); residência actual São Bernardo, Aveiro. Pais Benjamim + Irene — informação familiar não confirmada. 0 registos indexados."
+      "notes": "De Mortágua; local do casamento e residência atual carecem de confirmação por registo primário. Pais confirmados pela família: Benjamin dos Santos + Irene Clutilde da Costa; family-provided (confirmed by family, primary civil/parish records still pending). Grafias arquivísticas: Benjamim dos Santos e Irene Clotilde da Costa."
     },
     "rels": {
       "spouses": [
@@ -1839,7 +1887,8 @@
     "data": {
       "first name": "Luís Miguel",
       "last name": "dos Santos Almeida",
-      "gender": "M"
+      "gender": "M",
+      "notes": ""
     },
     "rels": {
       "parents": [
@@ -1860,7 +1909,8 @@
     "data": {
       "first name": "Beatriz",
       "last name": "",
-      "gender": "F"
+      "gender": "F",
+      "notes": ""
     },
     "rels": {
       "spouses": [
@@ -1877,7 +1927,8 @@
     "data": {
       "first name": "Matias",
       "last name": "Almeida",
-      "gender": "M"
+      "gender": "M",
+      "notes": ""
     },
     "rels": {
       "parents": [
@@ -1891,7 +1942,8 @@
     "data": {
       "first name": "Laura",
       "last name": "Almeida",
-      "gender": "F"
+      "gender": "F",
+      "notes": ""
     },
     "rels": {
       "parents": [
@@ -1903,10 +1955,10 @@
   {
     "id": "benjamim_santos",
     "data": {
-      "first name": "Benjamim",
+      "first name": "Benjamin",
       "last name": "dos Santos",
       "gender": "M",
-      "notes": "Pai de Clarinda — informação familiar não confirmada; 0 registos indexados."
+      "notes": "Pai de Clarinda dos Santos Almeida e esposo de Irene Clutilde da Costa. family-provided (confirmed by family, primary civil/parish records still pending). Variante ortográfica arquivística: Benjamim dos Santos."
     },
     "rels": {
       "spouses": [
@@ -1924,9 +1976,9 @@
     "id": "irene_santos",
     "data": {
       "first name": "Irene",
-      "last name": "dos Santos",
+      "last name": "Clutilde da Costa",
       "gender": "F",
-      "notes": "Mãe de Clarinda, esposa de Benjamim — informação familiar não confirmada; 0 registos indexados."
+      "notes": "Mãe de Clarinda dos Santos Almeida e esposa de Benjamin dos Santos. family-provided (confirmed by family, primary civil/parish records still pending). Variante ortográfica arquivística: Irene Clotilde da Costa."
     },
     "rels": {
       "spouses": [
@@ -1945,7 +1997,8 @@
     "data": {
       "first name": "Vitalina",
       "last name": "dos Santos Fernandes",
-      "gender": "F"
+      "gender": "F",
+      "notes": ""
     },
     "rels": {
       "parents": [
@@ -1966,7 +2019,8 @@
     "data": {
       "first name": "Martinho",
       "last name": "Fernandes",
-      "gender": "M"
+      "gender": "M",
+      "notes": ""
     },
     "rels": {
       "spouses": [
@@ -1983,7 +2037,8 @@
     "data": {
       "first name": "Carlos",
       "last name": "Fernandes",
-      "gender": "M"
+      "gender": "M",
+      "notes": ""
     },
     "rels": {
       "parents": [
@@ -2004,7 +2059,8 @@
     "data": {
       "first name": "Rita",
       "last name": "",
-      "gender": "F"
+      "gender": "F",
+      "notes": ""
     },
     "rels": {
       "spouses": [
@@ -2021,7 +2077,8 @@
     "data": {
       "first name": "Gonçalo",
       "last name": "Fernandes",
-      "gender": "M"
+      "gender": "M",
+      "notes": ""
     },
     "rels": {
       "parents": [
@@ -2035,7 +2092,8 @@
     "data": {
       "first name": "Catarina",
       "last name": "Fernandes",
-      "gender": "F"
+      "gender": "F",
+      "notes": ""
     },
     "rels": {
       "parents": [
@@ -2049,7 +2107,8 @@
     "data": {
       "first name": "Marco",
       "last name": "Fernandes",
-      "gender": "M"
+      "gender": "M",
+      "notes": ""
     },
     "rels": {
       "parents": [
@@ -2070,7 +2129,8 @@
     "data": {
       "first name": "Joana",
       "last name": "",
-      "gender": "F"
+      "gender": "F",
+      "notes": ""
     },
     "rels": {
       "spouses": [
@@ -2117,7 +2177,8 @@
     "data": {
       "first name": "Elisabete",
       "last name": "dos Santos",
-      "gender": "F"
+      "gender": "F",
+      "notes": ""
     },
     "rels": {
       "parents": [
@@ -2138,7 +2199,8 @@
     "data": {
       "first name": "Silvério",
       "last name": "",
-      "gender": "M"
+      "gender": "M",
+      "notes": ""
     },
     "rels": {
       "spouses": [
@@ -2155,7 +2217,8 @@
     "data": {
       "first name": "Pedro",
       "last name": "",
-      "gender": "M"
+      "gender": "M",
+      "notes": ""
     },
     "rels": {
       "parents": [
@@ -2169,7 +2232,8 @@
     "data": {
       "first name": "Sónia",
       "last name": "",
-      "gender": "F"
+      "gender": "F",
+      "notes": ""
     },
     "rels": {
       "parents": [
@@ -2238,7 +2302,8 @@
     "data": {
       "first name": "Marios",
       "last name": "dos Santos",
-      "gender": "M"
+      "gender": "M",
+      "notes": ""
     },
     "rels": {
       "parents": [
@@ -2259,7 +2324,8 @@
     "data": {
       "first name": "Clara",
       "last name": "",
-      "gender": "F"
+      "gender": "F",
+      "notes": ""
     },
     "rels": {
       "spouses": [
@@ -2276,7 +2342,8 @@
     "data": {
       "first name": "Rute",
       "last name": "",
-      "gender": "F"
+      "gender": "F",
+      "notes": ""
     },
     "rels": {
       "parents": [
@@ -2313,7 +2380,8 @@
     "data": {
       "first name": "André",
       "last name": "",
-      "gender": "M"
+      "gender": "M",
+      "notes": ""
     },
     "rels": {
       "parents": [
@@ -2327,7 +2395,8 @@
     "data": {
       "first name": "Claudia",
       "last name": "dos Santos",
-      "gender": "F"
+      "gender": "F",
+      "notes": ""
     },
     "rels": {
       "parents": [
@@ -2341,12 +2410,13 @@
     "data": {
       "first name": "António Amador",
       "last name": "de Almeida",
-      "gender": "M"
+      "gender": "M",
+      "notes": "Filho de Amador de Almeida + Deolinda do Carmo Sousa; parentela confirmada pela família, com registos primários ainda pendentes."
     },
     "rels": {
       "parents": [
         "amador_almeida",
-        "isabela_almeida"
+        "deolinda_do_carmo_sousa"
       ],
       "spouses": [
         "teresa_aa"
@@ -2363,7 +2433,8 @@
     "data": {
       "first name": "Teresa",
       "last name": "",
-      "gender": "F"
+      "gender": "F",
+      "notes": ""
     },
     "rels": {
       "spouses": [
@@ -2381,7 +2452,8 @@
     "data": {
       "first name": "Sofia",
       "last name": "de Almeida",
-      "gender": "F"
+      "gender": "F",
+      "notes": ""
     },
     "rels": {
       "parents": [
@@ -2403,7 +2475,8 @@
     "data": {
       "first name": "Francisco",
       "last name": "",
-      "gender": "M"
+      "gender": "M",
+      "notes": ""
     },
     "rels": {
       "spouses": [
@@ -2421,7 +2494,8 @@
     "data": {
       "first name": "Mafalda",
       "last name": "",
-      "gender": "F"
+      "gender": "F",
+      "notes": ""
     },
     "rels": {
       "parents": [
@@ -2435,7 +2509,8 @@
     "data": {
       "first name": "Marta",
       "last name": "",
-      "gender": "F"
+      "gender": "F",
+      "notes": ""
     },
     "rels": {
       "parents": [
@@ -2449,7 +2524,8 @@
     "data": {
       "first name": "Tomás",
       "last name": "",
-      "gender": "M"
+      "gender": "M",
+      "notes": ""
     },
     "rels": {
       "parents": [
@@ -2463,7 +2539,8 @@
     "data": {
       "first name": "Carla",
       "last name": "",
-      "gender": "F"
+      "gender": "F",
+      "notes": ""
     },
     "rels": {
       "parents": [
@@ -2502,7 +2579,8 @@
     "data": {
       "first name": "Sofia",
       "last name": "",
-      "gender": "F"
+      "gender": "F",
+      "notes": ""
     },
     "rels": {
       "parents": [
@@ -2531,7 +2609,8 @@
     "data": {
       "first name": "Nuno Gonçalo",
       "last name": "de Almeida",
-      "gender": "M"
+      "gender": "M",
+      "notes": ""
     },
     "rels": {
       "parents": [
@@ -2552,7 +2631,8 @@
     "data": {
       "first name": "Claudia",
       "last name": "",
-      "gender": "F"
+      "gender": "F",
+      "notes": ""
     },
     "rels": {
       "spouses": [
@@ -2569,7 +2649,8 @@
     "data": {
       "first name": "Henrique",
       "last name": "",
-      "gender": "M"
+      "gender": "M",
+      "notes": ""
     },
     "rels": {
       "parents": [
@@ -2598,12 +2679,13 @@
     "data": {
       "first name": "José",
       "last name": "Sousa Almeida",
-      "gender": "M"
+      "gender": "M",
+      "notes": ""
     },
     "rels": {
       "parents": [
         "amador_almeida",
-        "isabela_almeida"
+        "deolinda_do_carmo_sousa"
       ],
       "spouses": [
         "carmina_jsa"
@@ -2619,7 +2701,8 @@
     "data": {
       "first name": "Carmina",
       "last name": "",
-      "gender": "F"
+      "gender": "F",
+      "notes": ""
     },
     "rels": {
       "spouses": [
@@ -2675,7 +2758,8 @@
     "data": {
       "first name": "Tânia",
       "last name": "Almeida",
-      "gender": "F"
+      "gender": "F",
+      "notes": ""
     },
     "rels": {
       "parents": [
@@ -2719,11 +2803,11 @@
       "first name": "Amador",
       "last name": "de Almeida",
       "gender": "M",
-      "notes": "Pai de Hermínio — informação familiar não confirmada; 0 registos indexados."
+      "notes": "Pai de Hermínio de Sousa Almeida e esposo de Deolinda do Carmo Sousa. family-provided (confirmed by family, primary civil/parish records still pending)."
     },
     "rels": {
       "spouses": [
-        "isabela_almeida"
+        "deolinda_do_carmo_sousa"
       ],
       "children": [
         "herminio",
@@ -2734,12 +2818,12 @@
     }
   },
   {
-    "id": "isabela_almeida",
+    "id": "deolinda_do_carmo_sousa",
     "data": {
-      "first name": "Isabela",
-      "last name": "",
+      "first name": "Deolinda",
+      "last name": "do Carmo Sousa",
       "gender": "F",
-      "notes": "Mãe de Hermínio, esposa de Amador — informação familiar não confirmada; 0 registos indexados."
+      "notes": "Mãe de Hermínio de Sousa Almeida e esposa de Amador de Almeida. family-provided (confirmed by family, primary civil/parish records still pending). Nome anteriormente indicado na árvore corrigido pela família."
     },
     "rels": {
       "spouses": [
@@ -2764,7 +2848,7 @@
     "rels": {
       "parents": [
         "amador_almeida",
-        "isabela_almeida"
+        "deolinda_do_carmo_sousa"
       ]
     }
   },
