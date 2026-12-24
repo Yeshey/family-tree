@@ -262,6 +262,7 @@ interface PointerPos {
 }
 
 const pointers = new Map<number, PointerPos>()
+let lastPointerType: string | null = null
 let gesture:
   | {
       type: 'pan'
@@ -326,6 +327,7 @@ function startGesture() {
 
 canvas.addEventListener('pointerdown', (e) => {
   if (e.pointerType === 'mouse' && e.button !== 0) return
+  lastPointerType = e.pointerType
   pointers.set(e.pointerId, { x: e.clientX, y: e.clientY })
   // Capture the pointer only when the gesture starts on empty canvas. Capturing on
   // pointerdown over a card would retarget the resulting click to the canvas and the
@@ -418,7 +420,7 @@ canvas.addEventListener('click', (e) => {
   const card = target?.closest<HTMLButtonElement>('.card')
   if (!card) return
   const id = card.dataset.id
-  if (id) setFocus(id, { openPanel: true })
+  if (id) focusPerson(id, { openPanel: true })
 })
 
 canvas.addEventListener('dblclick', (e) => {
@@ -457,6 +459,13 @@ function setHover(id: string | null) {
   }
 }
 
+function focusPerson(id: string, opts: { openPanel?: boolean; fit?: boolean } = {}) {
+  setFocus(id, opts)
+  // Touch has no hover state. Keep the same relationship highlight visible after
+  // a tap so the selected person's immediate family stays easy to pick out.
+  if (lastPointerType === 'touch') setHover(id)
+}
+
 let hoverRaf = 0
 canvas.addEventListener('pointerover', (e) => {
   if (e.pointerType === 'touch') return
@@ -482,7 +491,7 @@ canvas.addEventListener('pointerout', (e) => {
 // Toolbar, panel, search, keyboard
 // ---------------------------------------------------------------------------
 
-$<HTMLButtonElement>('#btn-me').addEventListener('click', () => setFocus(ROOT_ID, { openPanel: true }))
+$<HTMLButtonElement>('#btn-me').addEventListener('click', () => focusPerson(ROOT_ID, { openPanel: true }))
 $<HTMLButtonElement>('#btn-fit').addEventListener('click', () => fitView(true))
 $<HTMLButtonElement>('#btn-focus').addEventListener('click', () => centerOnFocusAtReadableZoom())
 $<HTMLButtonElement>('#btn-zoom-in').addEventListener('click', () => zoomAtCenter(1.28))
@@ -503,7 +512,7 @@ detailBody.addEventListener('click', (e) => {
   const link = target?.closest<HTMLElement>('[data-focus-id]')
   if (!link) return
   const id = link.dataset.focusId
-  if (id) setFocus(id, { openPanel: true })
+  if (id) focusPerson(id, { openPanel: true })
 })
 panel.addEventListener('click', (e) => {
   if (e.target === panel) {
@@ -560,7 +569,7 @@ function highlightSearchItem() {
 function chooseSearch(id: string) {
   searchInput.value = ''
   closeSearch()
-  setFocus(id, { openPanel: true })
+  focusPerson(id, { openPanel: true })
   searchInput.blur()
 }
 
@@ -595,6 +604,7 @@ searchResults.addEventListener('click', (e) => {
   if (item?.dataset.searchId) chooseSearch(item.dataset.searchId)
 })
 document.addEventListener('pointerdown', (e) => {
+  lastPointerType = e.pointerType
   const target = e.target as Node
   if (!searchInput.parentElement?.contains(target)) closeSearch()
 })
