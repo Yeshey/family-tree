@@ -4,6 +4,8 @@ Combines the revised follow-up #2 findings and signed-in follow-up #3 findings s
 
 Report #4 final online pass additions are recorded in [research-report-4-final.md](research-report-4-final.md): Alfredo (1914) and Jaime (1919) are confirmed younger Cró siblings, and Geneall marriage years are secondary/index-only leads.
 
+The later [Report #5 paternal name-correction update](research-report-5-paternal-name-correction.md) adds negative exact-search results and one MyHeritage non-merge lead. It found no primary paternal couple evidence and does not change the family-confirmed parent links.
+
 ## Summary
 
 - The maternal Funchal lines are supported by ABM and FamilySearch records. José Marques's death in Curaçao on 18 Dec 1984 is confirmed in the FamilySearch Aruba Civil Registration collection.
